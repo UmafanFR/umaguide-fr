@@ -2032,3 +2032,141 @@ Non, à moins qu’elle soit votre Oshi
 Shinko Windy n’est pas très bonne et plutôt situationnel. Surtout que de bien meilleures uma Dirt sont sorties avant elle.
 
 :::
+
+## #73 - Mr. C.B & Twin Turbo ★★★
+
+![Image de présentation de la bannière Mr. C.B & Twin Turbo](/public/assets/Gacha-reviews/2026/073_Uma-Banner.png)
+
+:::: details REVIEW
+
+⏩ **Mr. C.B** :
+
+_Mr. C.B est une End Closer pour le Medium et le Long. Elle peut aussi courir parfaitement en tant que Late Surger. Avec de l’inspiration, elle peut courir en Mile (1 :star:). Elle possède un gold de Current Speed pour le Medium / Long et un gold d’accélération d’End Closer. Son unique est un boost de vélocité de seconde moitié de Mid-Race._
+ 
+- Elle possède 3 bonus de croissance : 10% en :speed:, 10% en :stamina: et 10% en :wit:. C’est un excellent combo, que ce soit en Medium ou Long. Elle utilisera généralement le deck basique de Grand Master : 2 Speed / 2 Wit / Ancestor / 1 Flex. Elle ne peut pas utiliser sa propre carte Wit, cela fait que ses cartes Wit seront généralement Mejiro Ramonu et Sweep Tosho. C'est un point négatif plutôt important vu qu'elle ne peut pas obtenir Daring Strike, un skill important pour les End Closers. De plus, le skill white de Daring Strike, Early Start, n'est pas bon car de puissance trop faible.
+ 
+- Ses gold skillls et skills évolués sont :
+ 
+    - **Beautiful Form**, la gold version de _Break the Mold_. C’est un gold de Current Speed qui s’active aléatoirement sur le 3ème corner des courses Medium et Long si l’utilisatrice est en dehors du top 40% (≥4 en CM et ≥5 en LoH).<br>
+    Le skill est très efficace et aura toujours une forte utilité. Il a aussi la durée max (à ce jour) pour un skill de cette puissance.<br>
+    Mr. C.B possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**Soaring Steps**_ est l’évolution de Mr. C.B pour son gold skill **Beautiful Form**. L’évolution améliore la puissance du boost de Current Speed.
+ 
+    ::: details Obtention
+ 
+    - Gagner le Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho) ou posséder au moins 2 skills d’accélération<br>
+    - Avoir au moins 150 000 fans.
+ 
+    ::: 
+
+    - **Encroaching Shadow**, la gold version de Straightaway Spurt. C’est un gold d’accéléraion d’End Closer, s’activant en ligne droite si l’utilisatrice rentre en Last Spurt Mode.<br>
+    Le skill est excellent, surtout en Long où il s’active sur toutes les courses. C’est l’outil d’accélération principal pour les End Closer, et n’est pour l’instant pas obtenable avec un support.<br>
+    Mr. C.B possède deux évolutions pour ce gold skill.<br>
+    <br>
+    - ↪️ **_Spring from the Earth_** est l’une des évolutions de Mr. C.B pour son gold skill **Encroaching Shadow**. L’évolution lui donne un boost de Field of View. Le boost est inutile.
+
+    ::: details Obtention
+ 
+    - Posséder au moins 4 skills d’End Closer.
+    - Avoir au moins 800 Wit.
+ 
+    :::
+
+    - ↪️ _**Dancing Flourish**_ est l’autre évolution de Mr. C.B pour son gold skill **Encroaching Shadow**. Le skill modifie son activation et se spécifie pour les courses Medium. Le skill évolué possède 2 activations différentes : <br>
+    Le skill s'active dans le premier quart du Late-Race ; si cette portion de la course est en ligne droite, l'activation est instantanée. Mais si c'est sur un corner, l'activation est aléatoire dans ce tronçon<br>
+    L’évolution est très bonne, car Encroaching Shadow ne s’active pas si le Late-Race ne se trouve pas sur une ligne droite. Cela lui permet d’être utilisable dans tous les Medium.<br>
+ 
+    ::: details Obtention
+ 
+    - Avoir au moins 2 skills pour le Medium
+    - Avoir au moins 800 Speed.
+ 
+    :::
+
+    :::warning 3ème Skill évolué
+
+    Les umas qui possède un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. Cela va dépendre des choix de Cygames si on reçoit de les skills en avance ou non
+
+    :::
+
+ 
+- Mr.C.B possède 2 Secret Events :
+
+    - Le premier lui demandera de gagner la Japan Cup et Arima Kinen de l’année classique. Ce sont donc 2 courses en plus. Elle reçoit en récompense 25 de Speed et Guts, 20 Skill Points et des hints pour _Breakin’ Out_.<br>
+    Cela reste un assez bon Event, surtout si vous pouvez faire l'autre Secret Event en même temps
+
+    - L'autre Secret Event ne peux s'activer que si vous avez sélectionné l'option du bas dans l'évènement aléatoire « A Little Love Story » ; après ça, il faut gagner au moins une course non obligatoire. Ce Secret Event peut se combiner avec le premier. Elle reçoit en récompense 15 d’énergie, 10 de Power et des hints pour Ramp Up.<br>
+    Si l'évènement « A Little Love Story » s’active avant la Japan Cup ou Arima Kinen de l’année classique, il est rentable de faire ces 2 courses en plus.
+ 
+- Elle possède aussi 2 white skills importants, _Uma Stan_ qui provient de ses skills à éveiller et _Tail Held High_ qui provient d’un de ses évènements.
+ 
+- Son unique, _**Lyrical Journey**_, est un boost de vélocité de durée accrue et de puissance réduite. La puissance de l’unique dans les courses Medium et Long s’améliore un peu si Mr. C.B se trouvent 20 mètres derrière l’uma en première place.<br>
+L’unique s’active en seconde moitié de Mid-Race si Mr. C.B se trouvent en dehors du top 50% (≥5 en CM et ≥ en LoH).<br>
+L'unique est très bon, et lui permet de rattraper le peloton avant le Late-Race.
+
+⏩ **Twin Turbo** :
+
+::: warning Review de Twin Turbo
+
+Twin Turbo est une uma ★, mais la review se concentre sur sa version ★★★
+
+:::
+
+_Twin Turbo est une Front Runner pour le Mile et le Medium. Elle possède un gold de vélocité de Front Runner et un gold d’accélération de Front Runner. Son unique est un boost de vélocité de forte durée et un debuff faible de Current Speed pour Twin Turbo en Last Spurt._
+ 
+- Elle possède un bonus de croissance : 30% en :speed:. Ce n’est pas si fort que ça. On utilise déjà 2 cartes Speed, ce qui est suffisant pour atteindre le cap. On essayera de la jouer avec une seule carte Speed / 2 Wit / Ancestor et 2 cartes Flex, principalement Guts.
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Giving It 1 000%**, la gold version de _Mad Dash_. C’est un gold skill de vélocité de Front Runner, qui donne un gros boost pour une forte consommation d’HPs (consomme plus qu’un gold skill de debuff d’HPs mais moins qu'un gold skill de recovery). Le skill dure un peu plus longtemps que les skill de vélocité basique. Le skill s’active aléatoirement dans la première partie du Mid-Race. Cette zone d'activation peut l'aider à sécuriser le lead contest.<br>
+    Twin Turbo possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**1 000% Output !**_ est l’évolution de Twin Turbo pour son gold skill **Giving it 1 000%**. L’évolution améliore la puissance du skill.
+ 
+    ::: details Obtention
+ 
+    - Dans l’évènement « Turbo Engine, Limit Break !! », prenez le premier choix ou avoir au moins 800 Speed
+    - Obtenir le skill Runaway ou posséder au moins 2 skills de Front Runner.
+
+    :::
+ 
+    - **Taking the Lead**, la gold version d’_Early Lead_. C’est un gold d’accélération pour Front Runner. Il s’active dès le début de la course.<br>
+    C’est un très bon skill, les Front Runners ont besoin de beaucoup d’accélération au début de la course pour prendre la première place. Cela lui libère aussi le fait de devoir prendre Mihono Bourbon Wit pour soit prendre une meilleure stats stick ou un autre skill gold.<br>
+    Twin Turbo possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**Turbo’s Leadin’ the Charge !**_ est l’évolution de Twin Turbo pour son gold skill **Taking the Lead**. L’évolution améliore la puissance du skill.
+ 
+    ::: details Obtention
+ 
+    - Gagner 3 courses Graded en tant que Front Runner
+    - Posséder au moins 2 skills d’accélération
+ 
+    :::
+ 
+- Twin Turbo possède 4 Secret Events :
+ 
+    - Le premier consiste à gagner le Satsuki Sho. C’est une course qui n’est pas dans ses objectifs. Elle reçoit en récompense 10 dans une stat aléatoire, 75 Skill Points et des hints pour _Up-Tempo_ pour un coût de 15 énergies.
+ 
+    - Le second consiste à gagner le Tokyo Yushun. C’est aussi une course qui n’est pas dans ses objectifs. Les récompenses sont similaires au premier, avec juste les hints pour Up-Tempo remplacé par _Rosy Outlook_.
+ 
+    - Le troisième consiste à gagner le Tanabata Sho. C’est une course dans ses objectifs. En récompense, elle reçoit 3 dans quatres stats aléatoires, 30 Skill Points et un hint pour _Runaway_. Il est important pour l’évolution de l’un des gold skills.
+ 
+    - Le dernier lui demande de gagner l’Arima Kinen (Senior).  C’est une course dans ses objectifs. En récompense, elle reçoit 1 dans toutes les stats, 50 Skill Points, et des hints pour _Deep Breath_ et _Nakayama Racecourse_.
+ 
+    Le 1er et 2nd Secret Event sont très intéressant pour la quantité de Skill Points qu'il donne. Avec les Skill Points donner par les courses, il est totalement possible de faire un minimum de 250 Skill Points.
+ 
+- Son unique, _**Turbo BLAST !**_, est un boost de vélocité de forte durée (13 secondes de durée de base) et faible puissance. Il est aussi un debuff faible de Current Speed pour Twin Turbo à partir du Last Spurt. L’unique s’active à 35% de distance de course si Twin Turbo est en tête et qu’il y est un écart d’au moins 1L avec l’uma en deuxième position. Le debuff de Current Speed s’active seulement si elle a activé la première partie de l’unique, et possède une valeur inférieur à un white skill. Le debuff est minuscule.<br>
+L’unique s'active bien, tant qu'elle n'affrontes pas d'autres Runaway, surtout Silence Suzuka. La durée du boost rends l'unique plutôt puissant, et lui fait un bon gain de distance. Le debuff, bien que faible, se trouvent sur la partie où elle est déjà plus lente de base que toutes les autres stratégies. Tout comme l'anime a pu le démontrer, elle faiit du tout ou rien. 
+
+#### Pull ou pas ? :
+
+On ne pull que pour Mr. C.B. Twin Turbo est une uma ★, elle tombera facilement sur d'autres pull uma. Donc si Mr. C.B est votre Oshi ou que vous êtes un joueur End Closer, c'est une bonne bannière.
+ 
+Mr. C.B est une très bonne uma, l’une des meilleures End Closer sortie depuis le début. Elle est normalement meilleure que Narita Taishin, mais sa propre carte et son gold skill Daring Strike fait que Narita Taishin reste meilleure. Elle devra attendre au moins la prochaine Narita Taishin Wit pour devenir meilleure qu’elle.
+ 
+Twin Turbo est de base une uma 1 étoile, donc il n’est pas nécessaire de pull pour elle immédiatement. Ses gold skills et unique sont bons, et elle est assez régulière en Team Trials, ce qui est bon vu que tout le monde peut l'avoir.
+
+Pullez en fonction de votre besoin pour Mr. C.B.
+
+::::
