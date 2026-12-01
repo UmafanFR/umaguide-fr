@@ -1,5 +1,5 @@
 ---
-title: Gacha - Shinko Windy ★★★ // Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)
+title: Gacha - Mr. C.B & Twin Turbo ★★★ // Mejiro Ramonu Wit SSR, Progenitors and Guides Group SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR, Jungle Pocket Speed SR & Hishi Akebono Power SR
 menuTitle: Bannière actuelle
 outline: [2, 3]
 description: Recommandations de pulls sur la/les bannière(s) actuelle(s) de umamusume ★★★ et cartes support SSR
@@ -24,7 +24,7 @@ Et surtout bonne chance 🌟
 
 :::
 
-![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/072_Banners.jpg)
+![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/073_Banners_preview.jpg)
 
 _Pour connaître les heures de début et de fin en France, il faut ajouter +2h._
 
@@ -75,68 +75,9 @@ Bonne chance à tous·tes !
 
 # Nouvelle bannière actuelle
 
-### Bannière Umamusume : Shinko Windy ★★★
+### Bannière Umamusume : Mr. C.B & Twin Turbo ★★★
 
-![Image de présentation de la bannière Shinko Windy](/public/assets/Gacha-reviews/2026/072_Uma-Banner.png)
-
-⏩ **Shinko Windy** :
-
-_Shinko Windy est une Pace Chaser pour le Mile Dirt. Avec de l’inspiration, elle peut courir en Medium et en Sprint mais aussi en tant que Late Surger. (1 :star: pour le Medium et Late Surger, 4 :star: pour le Sprint). Elle possède un gold de vélocité pour le Dirt et un gold green pour le Dirt. Son unique est un boost hybride de vélocité et d’accélération._
- 
-- Elle possède 3 bonus de croissance : 10% en :speed:, 10% en :power: et 10% en :guts:. C’est un très bon combo, le meilleur combo possible avec du Guts. Cela fait qu’elle est potentiellement intéressante avec un deck Guts. Sinon elle utilisera un deck basique.
- 
-- Ses gold skills sont :
- 
-    - **Full Speed**, la gold version de _Full Tilt_. C’est un gold de vélocité pour le Dirt. Il s’active aléatoirement en Last Spurt si l’utilisatrice est dans le top 50% et en mécanique de Last Spurt.<br>
-    La durée du skill est plus haute que la moyenne, mais son activation aléatoire en Last Spurt est une mauvaise chose. Le skill peut-être excellent, tout comme mauvais s’il s’active trop tard.
- 
-    - **Maestro of the Mud**, la gold version de _Muddy_. C’est un gold green pour le Dirt, s’activant dans les courses avec le Heavy ou Bad Track condition. Le skill donne 60 de Speed et Power.<br>
-    Le skill est fort sur les courses où il s’active, bien que cher sans hints pour Muddy.
- 
-- Un des évènements de ses Costume Event peut lui donner Fast Learner, ce qui lui donne 2 chances de le recevoir par carrière.
- 
-- Elle possède 2 Secret Events :
-
-    - Le premier est lié au fait de gagner Zen-Nippon Junior Yushun, M.C. Nambu Hai, February Stakes et Kashiwa Kinen. En récompense, elle reçoit 20 en Power et Speed, 30 Skill Points et des hints pour _Top Pick_. Afin de faire ce Secret Event, elle devra faire 3 courses en plus, seul February Stakes est dans sa carrière.
-
-    - Son deuxième s’active si pendant sa carrière, l’évènement **_The Big Prank Plan, Launched !_** s’active. Elle recevra du Speed et Power, et potentiellement de l’énergie et des hints pour _Forward, March !_
- 
-Son unique, _**Ding Dong, Boo !**_, est un boost hybride de vélocité et d’accélération. L’unique s’active si elle fait au moins un Duelling. Sur les courses Turf, l’unique ne possède pas le boost d’accélération.<br>
-L’unique est très situationnel, l’unique ne peut s’activer que sur la ligne droite finale. Ce n’est pas un très bon unique.
-
-#### Pull ou pas ? :
-
-Non, à moins qu’elle soit votre Oshi
- 
-Shinko Windy n’est pas très bonne et plutôt situationnel. Surtout que de bien meilleures uma Dirt sont sorties avant elle.
-
----
-
-### Bannière support : Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)
-
-![Image de présentation de la bannière Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)](/public/assets/Gacha-reviews/2026/072_Card-Banner.png)
-
-⏩**Maruzensky** :speed: :SSR:
-
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_52-maruzensky-speed-ssr-nakayama-festa-wit-ssr)
-
-⏩**Nishino Flower** :wit: :ssr:
-
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_34-sakura-bakushin-o-guts-ssr-nishino-flower-wit-ssr)
-
-#### PULL OU PAS
-
-La seule carte intéressante est Maruzensky Speed SSR. Elle est à pull seulement si vous jouez Front Runner ou si vous ne possédez qu’une seule carte META en Speed. Vous aurez juste à viser LB1 et cela sera suffiasant.
-
-Dans les autres cas, skippez la bannière.
-
----
-
-# Bannières à suivre (02 Décembre 23h)  
-
-<!-- ![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/071_Banners_early_preview.jpg) -->
-
-### Bannière Umamusume à suivre : Mr. C.B & Twin Turbo ★★★
+![Image de présentation de la bannière Mr. C.B & Twin Turbo](/public/assets/Gacha-reviews/2026/073_Uma-Banner.png)
 
 ⏩ **Mr. C.B** :
 
@@ -268,13 +209,11 @@ Twin Turbo est de base une uma 1 étoile, donc il n’est pas nécessaire de pul
 
 Pullez en fonction de votre besoin pour Mr. C.B.
 
-### Bannière Support à suivre : Mejiro Ramonu Wit SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR & Jungle Pocket Speed SR
+---
 
-::: warning Ce n'est pas forcément la Review Finale
+### Bannière support : Mejiro Ramonu Wit SSR, Progenitors and Guides Group SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR, Jungle Pocket Speed SR & Hishi Akebono Power SR
 
-Je pense que beaucoup d'entre vous on vu l'information passé, la bannière de Progenitors and Guides va être potentiellement fusionner avec cette bannière. Si c'est le cas, la review sera modifié dès qu'on aura l'information officielle pour prendre en compte de ce changement. Mais pour donnez une idée de que cela peut apporter, il est possible que je vous conseille de MLB les 2 cartes. Cela deviendrait la meilleur bannière que l'on a vu depuis le début du jeu, pour 2 cartes qui ont durée de vie d'au moins 2 scénarios.
-
-:::
+![Image de présentation de la bannière Mejiro Ramonu Wit SSR, Progenitors and Guides Group SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR, Jungle Pocket Speed SR & Hishi Akebono Power SR](/public/assets/Gacha-reviews/2026/073_Card-Banner.png)
 
 ⏩**Mejiro Ramonu** :wit: :SSR:
 
@@ -292,6 +231,25 @@ Hint Levels 4 veut dire deux choses : Le hint donne un skill maxé. Le skill sor
  
 - Son gold skill est **Superb Gait**, la gold version de _Graceful Gait_. C’est un gold skill de vélocité pour le Mile/Medium, s’activant aléatoirement en Mid-Race.
 C’est un bon gold skill basique.
+
+⏩**Progenitors and Guides** :group: :SSR:
+
+_Progenitors and Guides est une carte scénario pour Grand Masters._ 
+
+- La carte, bien que techniquement backloaded, est utilisable dès LB0. A 1LB, elle débloque Stamina Bonus puis Training Effectiveness à 3LB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus, 15 de Mood Effect et Skill Point Bonus quand sa jauge est pleine. Cela fait que son Friendship Bonus est au final de 32 ce qui est bon.<br>
+Sur Grand Masters, après un entraînement avec elle, vous pouvez déclencher un événement récurrent qui vous donne le choix entre 3 Fragments, mais aussi le buff Pure Passion, qui lui permet de faire à nouveau des rainbow. Ses 2 évènements d'après-entraînement arriveront plus souvent avec l'utilisation du Goddess's Wisdom de Godolphin Barb (Bleu), qui améliore les chances des évènements d'après-entraînement.
+ 
+- Elle possède un bon Friendship Bonus, un bon Training Effectiveness, un peu de Mood Effect et une bonne quantité de Stat Bonus (Speed Bonus / Power Bonus / Skill Point Bonus et Stamina Bonus). Cela fait que ses rainbows et cross-training sont plutôt puissants.
+ 
+- Elle possède Event Recovery et Event Effectiveness, dû même niveau que les autres cartes Group. Ses évènements seront tout simplement plus puissants.
+ 
+- Progenitors and Guides possède 5 Rendez-vous. Le dernier rendez-vous nous donne le gold skill **Divine Speed**, la gold version de _High Speed_. C’est un skill de Current Speed et de recovery universelle, s’activant aléatoirement en seconde moitié de course.<br>
+Le skill est excellent et aura toujours de la valeur. Ne ratez jamais les rendez-vous.
+ 
+- La carte possède une excellente liste de skills, surtout pour leur qualité. Elle donne _Uma Stan_ et _Straightaway Adept_ avec l’un des rendez-vous, ce qui fait qu’elle devient la meilleure carte pour obtenir et farm _Uma Stan_.  Elle donne aussi _Productive Plan_, _Countermeasure_ et _All I’ve Got_ dans ses rendez-vous.<br>
+Dans ses évènements aléatoires, vous pourrez obtenir _Ramp Up_, _Sprint Corners_, _Long Straightaways_ et un choix entre _Corner Adept_, _Mile Corners_ et _Medium Corners_.
 
 ⏩**Agnes Tachyon** :power: :sr:
 
@@ -346,15 +304,27 @@ Son cross-training est inexistant en dehors de ses Stats Bonus.
  
 - Son dernier Chain Event vous donne le choix de prendre 20 d’énergie et du Mood ou de prendre _Straightaways Spurt_.
 
+⏩**Hishi Akebono** :power: :sr:
+
+_Hishi Abebono Power SR est une carte spécialiste pour le Sprint._
+ 
+- La carte est backloaded. A 1LB, elle obtient Initial Friendship Gauge puis Power Bonus à MLB.
+ 
+- Son Unique Effect lui donne 5 de Training Effectiveness et Skill Point Bonus.
+ 
+- Elle possède un faible Friendship Bonus, un bon Special Priority et un excellent Mood Effect. Ses rainbows sont correct, mais son cross-training est très bon. Elle devient la meilleure carte Power SR en cross-training et comparable avec le top pour les rainbows.
+ 
+- Elle propose une liste de 7 hints❗, principalement pour la frontline en Sprint. Elle possède un très bon Hint Levels et Hint Frequency. Ses hints seront puissants.
+ 
+- Son dernier Chain Event nous donne le choix entre 15 Power, 10 Guts et _Sprint Straightawys_ contre 20 Energy et 20 Skill Points.
+
 #### PULL OU PAS
 
-Les cartes SR sont peu intéressantes, on va se concentrer sur Mejiro Ramonu Wit SSR.
+Oui, c’est la meilleure bannière que l’on a eu depuis le début du jeu.
 
-Avant de pull pour elle, utilisez tous vos free pull (120 normalement), et faites en conséquence. Finir le premier Spark vous donnera au minimum Mejiro Ramonu LB0, vous pourrez décider de faire le 2ème spark en fonction de votre chance et de vos crystaux SSR. L'optimal est de MLB Mejiro Ramonu et de pull Progenitors and Guides LB0 pour avoir le slot de carte flex libre. C'est l'objectif à atteindre, surtout pour les joueurs fortement axé vers le PvP. Perma Borrow l'une des 2 est un mauvais choix, sauf pour les joueurs casu. Elle est pour l'instant la meilleur carte Wit du jeu, principalement en statstick.
+Outre Hishi Akebono Power et Symbole Rudolf Stamina SR, les autres cartes SR sont peu intéressantes. Symbole Rudolf Stamina SR remplace sa carte R pour la création de debuffeuses. Hishi Akebono Power SR est une bonne statstick SR. Si on prenait seulement ce compartiment, elle serait la meilleure carte Power SR du jeu. Même en ajoutant les skills, elle reste dans le top des cartes Power SR. C’est une bonne carte pour les personnes qui débutent.
 
-Sa durée de vie varie entre 1 et 2,5 scénario en fonction du style de course. Grand Master est le dernier scénario avec 2 cartes Wit obligatoire et dès le Projet l'Arc, on va utiliser 1 carte Wit. Il y aura quand même en PvP, des CM et LoH, où on utilisera 2 cartes Wit pendant l'Arc. Elle deviendra alors cette seconde carte Wit, surtout pour les Late Surger et End Closer. L'avoir vous laissera toujours le slot de Flex libre.
-
-C'est une (très) bonne cible, surtout grâce aux 120 pulls gratuits. Finissez le spark, et voyez si vous tentez un 2e spark en fonction de ce que vous avez eu sur le premier spark.
+Mejiro Ramonu Wit SSR est pour l’instant la meilleure carte Wit dans le jeu, bien que ce ne soit pas un gros power creep. Sa durée de vie varie entre 1 et 2,5 scénario en fonction du style de course. Grand Master est le dernier scénario avec 2 cartes Wit obligatoire (et encore, il est possible d'utiliser une seule carte Wit) et dès le Projet l'Arc, on va utiliser 1 carte Wit. Il y aura quand même en PvP, des CM et LoH, où on utilisera 2 cartes Wit pendant l'Arc. Elle deviendra alors cette seconde carte Wit, surtout pour les Late Surger et End Closer. L'avoir vous laissera toujours le slot de Flex libre dans le futur
 
 ::: tip Durée de vie de Ramonu Wit en fonction de la stratégie
 
@@ -367,6 +337,100 @@ C'est une (très) bonne cible, surtout grâce aux 120 pulls gratuits. Finissez l
 **End Closer :** C'est le cas le plus spécial. Cela va dépendre de votre comparaison entre Mejiro Ramonu et Mr. C.B. Si vous trouvez que Mejiro Ramonu est la plus importante des 2, la carte durera jusqu'au début U.A.F Ready GO !, le scénario après le Projet L'Arc, en attendant Narita Taishin Wit SSR (qui sera la carte Wit pour les End Closer pendant un très long moment). Si Mr.C.B est la plus importante, elle restera la carte Wit secondaire jusqu'à la fin de L'Arc (dans les CM et LoH à 2 cartes Wit).
 
 :::
+
+Progenitors and Guides est une carte obligatoire à avoir. Premièrement, c’est une carte scénario et il faut toujours posséder la carte scénario pour libérer le slot de Flex. Deuxièmement, la carte possède une longue durée de vie pour les decks Parents.
+ 
+Outre que pendant le scénario après Grand Masters, Projet L’Arc, on continuera de faire nos parents sur Grand Masters, Progenitors and Guides restera dans nos decks parents même après. Elle est la meilleure carte pour loop Uma Stan, en plus de donner d’autres skills tout aussi utile et important. Cela est aussi dû au fait qu’en tant que carte Group (c’est la même chose pour les cartes Pal), l’auto-training fera tous les rendez-vous.
+
+C’est une bannière à pull, car comme dit plus haut, c’est probablement la meilleure bannière que l’on a eu depuis le début. Le minimum à avoir est Mejiro Ramonu Wit SSR MLB et Progenitors and Guides LB0. Si vous pouviez atteindre MLB  pour Progenitors, sans utiliser trop de carats, cela serait excellent car la carte devient bien meilleure à MLB.avec son Training Effectiveness.
+
+---
+
+# Bannières à suivre (14 Décembre 23h)  
+
+![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/074_Banners_early_preview.jpg)
+
+### Bannière Umamusume à suivre : Daiichi Ruby ★★★
+
+⏩ **Daiichi Ruby** :
+
+_Daiichi Ruby est une Late Surger pour le Sprint et le Mile. Elle peut aussi courir parfaitement en tant qu’End Closer. Avec de l’inspiration, elle peut courir en Medium et en tant que Pace Chaser (4 étoiles et 1 étoile). Elle possède un gold hybride de vélocité et de debuff et un gold d’accélération pour le Sprint et le Mile. Son unique est un boost de Current Speed de fin de Mid-Race._
+ 
+- Elle possède 2 bonus de croissance : 20% en :power: et 10% en :wit:. C’est un puissant combo, qui lui permet de jouer une carte Guts en Flex (Le deck pendant Grand Master est généralement 2 Speed / 2 Wit / Progenitors and Guide Group SSR / Flex).
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Vying for the Throne**, la gold version de _Pressure_ (Le nom sera modifié, il existe déjà un skill de ce nom). C’est un gold skill de vélocité et de debuff de Current Speed de Late Surger. Il s’active aléatoirement dans le Final Corner si l’utilisatrice ne se trouve pas dans le top 40%. Le debuff de Current Speed s’applique sur les 3 umas devant et derrière l’utilisatrice<br>
+    Le skill est puissant, et aura toujours de l’utilité (sauf dans les CM où les debuffs seront désactivés). En Sprint et Mile, le skill peut créer du carry-over, ce qui rend le skill encore plus fort.
+ 
+    - _**Ever Graceful**_ est l’une des évolutions de Daiichi Ruby pour **Vying for the Throne**. L’évolution améliore la puissance du boost de vélocité.
+ 
+    ::: details Obtention
+ 
+    -Pendant l’évènement à choix « No Weakness Is Permitted », prenez le premier choix et obtenez le bon résultat (_Pumped_ + 10 Energy + 20 Guts) ou avoir au moins 800 de Power
+    -Posséder au moins 2 skills de Late Surger
+    -Posséder au moins 3 skills de vélocité
+ 
+    :::
+ 
+    - _**My Clan’s Code of Honor**_ est l’autre évolution de Daiichi Ruby pour **Vying for the Throne**. Le skill change complètement est devient un puissant boost de Current Speed. Le skill s’active seulement dans les courses Sprint, toujours aléatoirement dans le Final Corner si Daiichi Ruby n’est pas dans le top 40%. Le boost devient plus puissant si Daiichi Ruby ne rush pas pendant la course.<br>
+    C’est une bonne évolution, qui aura toujours de l’utilité pour Daiichi Ruby. Cela lui permet d’être joué en tant qu’End Closer en Sprint.
+ 
+    ::: details Obtention
+ 
+    -Ne rater aucun entraînement pendant la run ou activer 3 évènements qui améliore le Mood.
+    -Avoir au moins 800 Wit
+ 
+    :::
+ 
+    - **Lightning Surge**, la gold version de _Leap Forward_. C'est un gold d’accélération pour le Sprint et le Mile, qui s’active en Late-Race si l’utilisatrice est dans le bottom 50% et si elle entreprend de tenter un dépassement.<br>
+    C’est un excellent skill d’accélération, fiable pour les Late Surgers et les End Closers. Comparé à **Encroaching Shadow**, et à supposer que le timing soit parfait ou presque, Lightning Surge sera plus puissant dû à sa durée 2 fois plus longue (plus proche de 2,2 fois).
+ 
+    - _**Always the Most Brilliant**_ est l’évolution de Daiichi Ruby pour **Lightning Surge**. L’évolution obtient un debuff de Current Speed sur l’uma la plus proche qui la devance.<br>
+    Ce n’est pas incroyable, mais c’est utile pour les skills qui requiert de dépasser une ou plusieurs umas, pour faciliter ce premier dépassement.
+ 
+    ::: details Obtention
+ 
+    -Gagner une course G1 Sprint deux fois ou gagné une course G1 Mile deux fois
+    -Posséder au moins 2 skills pour le Sprint ou posséder au moins 2 skills pour le Mile
+ 
+    :::
+ 
+- Daiichi Ruby possède 1 Secret Event :
+ 
+    - Elle le débloque si elle gagne Hanshin Juvenviles Fillies, Oka Sho, NHK Mile Cup, Takamatsunomiya Kinen, Victoria Mile, Yasuda Kinen (Senior), Sprinters Stakes (Seniors) et Mile Championship (Senior). Elle obtient en récompense 20 en Speed, Power, Guts, et Wit, mais aussi 15 Skill Points et des hints pour _Sprint Corners_, _Mile Corners_, et _Outer Swell_.<br>
+    L'événement demande de courir 3 courses en plus. L’évènement n’est pas très rentable, Grand Masters nous permet d’atteindre au-dessus de 1200 pour ces 4 Stats (quand on fait une uma pour le Sprint et le Mile).
+ 
+- Son unique, _**Ever Supreme**_ (le nom est incroyable), est un boost de Current Speed et un faible debuff de Current Speed pour les 4 umas en tête. L’unique s’active en fin de Mid-Race / début de Late-Race, si Daiichi Ruby est entre le bottom 40% et le top 90% (≥5 n ≤8 en CM / ≥7 n ≤11 en LoH) et que Daiichi Ruby ne Rush pas.<br>
+L’unique est fort et possède aussi de l’utilité pour son équipe. Bien que le debuff soit faible, il se combine bien avec _**Ever Graceful**_ (**Vying for the Throne**).
+
+#### Pull ou pas ? :
+
+Si elle est votre Oshi, ou que vous voulez une bonne uma Sprint / Mile pour le PvP, oui.
+ 
+Daiichi Ruby est forte de base en tant qu’Ace, mais elle est aussi forte en tant que Debufeuse avec ses skills d’Ace. Son combo de bonus est aussi très utile, lui laissant du choix pour son Flex, que ce soit pour accentuer son côté Debuffeuse ou Ace.
+ 
+Tous son kit se complètent bien et créent des synergies entre eux. _**Ever Graceful**_ peut gâcher un peu son boost de Target Speed, mais _**Always the Most Brilliant**_ est là pour l’aider avec son boost d’accélération., Les 2 avec l’unique _**Ever Supreme**_ aide ses alliés. Elle peut aussi décider de jouer plus en Solo Ace en Sprint avec _**My Clan’s Code of Honor**_ si vous préférez ça.
+ 
+Daiichi Ruby est une uma complète, que ce soit en tant qu’Ace mais aussi coéquipière pour le PvP. C’est une bonne uma à pull.
+
+### Bannière Support à suivre : Oguri Cap Wit SSR & Sirious Symboli Wit SSR (rerun)
+
+⏩**Oguri Cap** :wit: :SSR:
+
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.#_62-yaeno-muteki-guts-ssr-oguri-cap-wit-ssr)
+
+⏩**Sirious Symboli** :wit: :SSR:
+
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.#_40-symboli-rudolf-stamina-ssr-sirius-symboli-wit-ssr)
+
+#### PULL OU PAS
+
+Non.
+
+Oguri Cap reste une carte intéressante en borrow pour les Pace Chaser en Medium, mais elle n'est pas à pull. Seul les Late Surger peuvent avoir une raison de borrow Sirious Symboli Wit SSR, surtout car elle n'ont pas une bonne carte Wit. Les 2 cartes sont obsolètes.
+
+Ne pullez pas sur cette bannière
 
 ### Vous pouvez consulter les archives des précédentes bannières
 
