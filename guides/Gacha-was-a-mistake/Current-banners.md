@@ -418,11 +418,11 @@ Daiichi Ruby est une uma complète, que ce soit en tant qu’Ace mais aussi coé
 
 ⏩**Oguri Cap** :wit: :SSR:
 
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.#_62-yaeno-muteki-guts-ssr-oguri-cap-wit-ssr)
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_62-yaeno-muteki-guts-ssr-oguri-cap-wit-ssr)
 
 ⏩**Sirious Symboli** :wit: :SSR:
 
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.#_40-symboli-rudolf-stamina-ssr-sirius-symboli-wit-ssr)
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_40-symboli-rudolf-stamina-ssr-sirius-symboli-wit-ssr)
 
 #### PULL OU PAS
 
