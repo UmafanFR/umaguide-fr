@@ -430,7 +430,7 @@ Non.
 
 Oguri Cap reste une carte intéressante en borrow pour les Pace Chaser en Medium, mais elle n'est pas à pull. Seul les Late Surger peuvent avoir une raison de borrow Sirious Symboli Wit SSR, surtout car elle n'ont pas une bonne carte Wit. Les 2 cartes sont obsolètes.
 
-Ne pullez pas sur cette bannière
+Ne pullez pas sur cette bannière.
 
 ### Vous pouvez consulter les archives des précédentes bannières
 
