@@ -1,5 +1,5 @@
 ---
-title: Gacha - Daitaku Helios ★★★ // K.S. Miracle Guts SSR & Aston Machan Speed SR
+title: Gacha - Shinko Windy ★★★ // Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)
 menuTitle: Bannière actuelle
 outline: [2, 3]
 description: Recommandations de pulls sur la/les bannière(s) actuelle(s) de umamusume ★★★ et cartes support SSR
@@ -24,7 +24,7 @@ Et surtout bonne chance 🌟
 
 :::
 
-![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/070_Banners.jpg)
+![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/072_Banners.jpg)
 
 _Pour connaître les heures de début et de fin en France, il faut ajouter +2h._
 
@@ -75,193 +75,298 @@ Bonne chance à tous·tes !
 
 # Nouvelle bannière actuelle
 
-### Bannière Umamusume : Daitaku Helios ★★★
+### Bannière Umamusume : Shinko Windy ★★★
 
-![Image de présentation de la bannière Daitaku Helios](/public/assets/Gacha-reviews/2026/070_Uma-Banner.png)
+![Image de présentation de la bannière Shinko Windy](/public/assets/Gacha-reviews/2026/072_Uma-Banner.png)
 
-⏩ **Daitaku Helios** :
+⏩ **Shinko Windy** :
 
-_Daitaku Helios est une Front Runner pour le Mile. Elle peut aussi courir parfaitement en tant que Pace Chaser. Avec de l’inspiration, elle peut courir en Sprint et en Medium (1 :star: pour les 2). Elle possède deux gold de vélocité pour le Mile. Son unique est un boost de vélocité de deuxième moitié de Mid-Race._
+_Shinko Windy est une Pace Chaser pour le Mile Dirt. Avec de l’inspiration, elle peut courir en Medium et en Sprint mais aussi en tant que Late Surger. (1 :star: pour le Medium et Late Surger, 4 :star: pour le Sprint). Elle possède un gold de vélocité pour le Dirt et un gold green pour le Dirt. Son unique est un boost hybride de vélocité et d’accélération._
  
-- Elle possède 2 bonus de croissance : 15% en :speed: et 15% en :power:. C’est un très bon combo, qui se complète toujours bien. Cela lui donne aussi de la flexibilité sur son deck pour prendre une carte Guts avec 2 Speed 2 Wit et la carte scénario.
+- Elle possède 3 bonus de croissance : 10% en :speed:, 10% en :power: et 10% en :guts:. C’est un très bon combo, le meilleur combo possible avec du Guts. Cela fait qu’elle est potentiellement intéressante avec un deck Guts. Sinon elle utilisera un deck basique.
  
 - Ses gold skills sont :
  
-    - **Changing Gears**, la gold version de _Shifting Gears_. C’est un gold de vélocité pour le Mile, qui s’active aléatoirement en Mid-Race si elle est dans le top 50%.<br>
-    C’est un bon gold de vélocité basique, qui a une légère chance de créer du carry-over.
+    - **Full Speed**, la gold version de _Full Tilt_. C’est un gold de vélocité pour le Dirt. Il s’active aléatoirement en Last Spurt si l’utilisatrice est dans le top 50% et en mécanique de Last Spurt.<br>
+    La durée du skill est plus haute que la moyenne, mais son activation aléatoire en Last Spurt est une mauvaise chose. Le skill peut-être excellent, tout comme mauvais s’il s’active trop tard.
  
-    - **Reckless Charge**, la gold version de _No Looking Back_. C’est un gold de vélocité pour le Mile, s’activant aléatoirement en seconde moitié de Mid-Race si l’utilisatrice est dans le top 50%.<br>
-    C’est un bon gold de vélocité basique, qui a une assez haute possibilité de créer du carry-over.
+    - **Maestro of the Mud**, la gold version de _Muddy_. C’est un gold green pour le Dirt, s’activant dans les courses avec le Heavy ou Bad Track condition. Le skill donne 60 de Speed et Power.<br>
+    Le skill est fort sur les courses où il s’active, bien que cher sans hints pour Muddy.
  
 - Un des évènements de ses Costume Event peut lui donner Fast Learner, ce qui lui donne 2 chances de le recevoir par carrière.
-
-- Elle possède plusieurs Secret Events, bien que trois d’entre eux amènent au résultat : <br>
-    - Son premier Secret Event requiert de gagner 2 fois Yasuda Kinen (Classic et Senior) et Mile Championship (Classic et Senior), pour 30 de Speed, un hint pour Productive Plan et Unyielding Spirit. Cela fait qu’elle doit faire une course en plus, le Yasuda Kinen (Classic). Cela rends le Secret Event rentable.<br>
-    - Parmi ses Secrets Events, 3 la récompensent avec un hint pour Runaway. Si Daitaku Helios gagne l’Arima Kinen (Senior) en tant que Front Runner, elle l’obtient directement. En cas d'échec, on peut toujours obtenir Runaway si le 1e secret event (décrit plus haut) avait été complété pendant la run, et à condition que Mejiro Palmer affronte votre Helios pendant ledit Arima Kinen (senior). Peu importe le résultat de la course.<br>
-    - Son dernier Secret Event s’active dans les courses où elle est la favorite pour gagner. Elle obtient le skill malus _**Gonna Be Ur #1 FRFR**_. Le skill lui augmente sa chance de Rush. Essayez de ne jamais l’avoir en favorite, surtout si vous la jouez Runaway, le Rush détruit votre course si elle Spot Struggle. En carrière, le malus se soigne pour un coût en énergie et reçoit en récompense en stats et skill points.
  
-- Son unique, **_Hands in the Air Like Ya Don’t Care !_**, est un boost de vélocité de puissance réduite. Il s’active aléatoirement en seconde moitié de Mid-Race si elle est dans le top 50%. En fonction de la distance, l’unique dure plus longtemps. Sur les courses Sprint et Mile, l’unique a une durée accrue, alors qu’en Medium et Long, la durée est basique.<br>
-C’est un assez bon unique, dû à son activation en Mid-Race et la possibilité de créer du carry-over. Cela lui donne un outil en plus pour lutter pour la première place contre les autres Front Runner ou Runaway.
+- Elle possède 2 Secret Events :
+
+    - Le premier est lié au fait de gagner Zen-Nippon Junior Yushun, M.C. Nambu Hai, February Stakes et Kashiwa Kinen. En récompense, elle reçoit 20 en Power et Speed, 30 Skill Points et des hints pour _Top Pick_. Afin de faire ce Secret Event, elle devra faire 3 courses en plus, seul February Stakes est dans sa carrière.
+
+    - Son deuxième s’active si pendant sa carrière, l’évènement **_The Big Prank Plan, Launched !_** s’active. Elle recevra du Speed et Power, et potentiellement de l’énergie et des hints pour _Forward, March !_
+ 
+Son unique, _**Ding Dong, Boo !**_, est un boost hybride de vélocité et d’accélération. L’unique s’active si elle fait au moins un Duelling. Sur les courses Turf, l’unique ne possède pas le boost d’accélération.<br>
+L’unique est très situationnel, l’unique ne peut s’activer que sur la ligne droite finale. Ce n’est pas un très bon unique.
 
 #### Pull ou pas ? :
 
-Non, sauf si elle est votre Oshi.
+Non, à moins qu’elle soit votre Oshi
  
-Daitaku Helios est assez bonne et le Runaway la rend un peu unique. Elle se rapproche un peu de Maruzensky (Summer), en ayant un meilleur Mid-Race, bien que Maruzensky (Summer) possède des moyens pour décider où activer son unique.
+Shinko Windy n’est pas très bonne et plutôt situationnel. Surtout que de bien meilleures uma Dirt sont sorties avant elle.
 
 ---
 
-### Bannière support : K.S. Miracle Guts SSR & Aston Machan Speed SR
+### Bannière support : Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)
 
-![Image de présentation de la bannière K.S. Miracle Guts SSR & Aston Machan Speed SR](/public/assets/Gacha-reviews/2026/070_Card-Banner.png)
+![Image de présentation de la bannière Maruzensky Speed SSR & Nishino Flower Wit SSR (rerun)](/public/assets/Gacha-reviews/2026/072_Card-Banner.png)
 
-⏩**K.S. Miracle** :guts: :SSR:
+⏩**Maruzensky** :speed: :SSR:
 
-- La carte est frontloaded. A 1LB, elle débloque Guts Bonus puis Initial Power à 3LB.
- 
-- Son Unique Effect lui donne 2 Power Bonus quand sa jauge est à 80 (orange)
- 
-- Ses rainbows sont plutôt bons dès LB0 avec un Friendship Bonus et Special Priority correct. Les Power Bonus et Guts Bonus améliorent bien ses rainbows. Son cross-training est faible, reposant surtout sur un bon Mood Effect et les Stats Bonus.
- 
-- Elle propose une liste de 6 hints, principalement de Pace Chaser et pour le Sprint. Elle possède un bon Hint Level et Hint Frequency. Ses hints seront sympas.
- 
-- Son gold skill est **Neck and Neck**, la gold version d’_Head-On_. C’est un gold d’accélération pour Pace Chaser, s’activant aléatoirement dans la première moitié du Late-Race et à condition qu’elle soit dans le top 50%.<br> 
-C'est un très bon skill, dû aussi  la rareté des skills d'accélération pour les Pace Chasers. Le skill est meilleur sur les distances plus courtes.<br>
-C’est aussi la dernière carte qui donne ce gold skill.
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_52-maruzensky-speed-ssr-nakayama-festa-wit-ssr)
 
-⏩**Aston Machan** :speed: :sr:
+⏩**Nishino Flower** :wit: :ssr:
 
-- La carte est backloaded. A 1LB, elle débloque Initial Speed puis Speed Bonus à MLB
- 
-- Son Unique Effect lui donne 10 de Friendship Bonus et un second Speed Bonus. Cela fait que son Friendship Bonus est en réalité plus élevé que ce que la carte montre. Elle possède 32 de Friendship Bonus.
- 
-- Ses rainbows sont corrects, avec son bon Friendship Bonus et Speed Bonus, malgré un faible Special Priority. Ses rainbows sont moins forts que Sweep Tosho Speed SR et Shunko Windy Speed SR. Son cross-training est faible, avec son faible Training Effectiveness et ses Speed Bonus. Elle est généralement moins bonne que les autres Speed SR.
- 
-- Elle propose une liste de 7 hints, dont les très recherchés _Groundwork_ et _Dodging Danger_. Elle possède un très bon Hint Levels et Hint Frequency. Ses hints seront puissants.
- 
-- Son dernier Chain Event peut nous donner au choix : 10 Energy + trois skill hint d’_Intimidate_ ou 7 Speed et Power et trois skill hint de _Mad Dash_. _Mad Dash_ est le meilleur choix pour une Front Runner, mais _Intimidate_ est bon pour les courses Sprint.
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_34-sakura-bakushin-o-guts-ssr-nishino-flower-wit-ssr)
 
 #### PULL OU PAS
 
-Non, ou seulement pour les personnes qui jouent des Pace Chaser.
- 
-K.S. Miracle Guts SSR est la meilleure des 2 cartes qui donne Neck and Neck, en étant plutôt sympa et utilisable pendant le prochain scénario. Le fait qu’elle soit frontloaded est une bonne chose, elle ne devrait pas demander trop de carats. Elle est utilisable dès LB0, bien que le LB1 est appréciable. En gain de stats pur, elle reste inférieur à Haru Urara Guts SSR, et cela va le rester pendant un bon momemnt encore.
- 
-Aston Machan Speed SR est surtout intéressante pour le hint farmin, et utilisable dès LB0 pour cette fonction. Sur les autres points, elle est plus faible que sa compétition directe en Speed SR.
- 
-Ce n’est pas une bannière à pull dans la majorité des cas.
+La seule carte intéressante est Maruzensky Speed SSR. Elle est à pull seulement si vous jouez Front Runner ou si vous ne possédez qu’une seule carte META en Speed. Vous aurez juste à viser LB1 et cela sera suffiasant.
+
+Dans les autres cas, skippez la bannière.
 
 ---
 
-# Bannières à suivre (09 Novembre 23h)  
+# Bannières à suivre (02 Décembre 23h)  
 
-![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/071_Banners_early_preview.jpg)
+<!-- ![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/071_Banners_early_preview.jpg) -->
 
-### Bannière Umamusume à suivre : Mejiro Ryan (Valentine) & Ines Fujin (Valentine) ★★★
+### Bannière Umamusume à suivre : Mr. C.B & Twin Turbo ★★★
 
-⏩ **Mejiro Ryan (Valentine)** :
+⏩ **Mr. C.B** :
 
-_Mejiro Ryan (Valentine) est une Pace Chaser pour le Medium. Elle peut courir parfaitement en tant que Late Surger. Avec de l’inspiration, elle peut courir en Long et en Mile (respectivement 1 :star: et 4 :star:). Elle possède un gold d’accélération de Pace Chaser et un gold de vélocité universel. Son unique est un boost de vélocité de Mid-Race, avec un peu d’accélération en Medium._
+_Mr. C.B est une End Closer pour le Medium et le Long. Elle peut aussi courir parfaitement en tant que Late Surger. Avec de l’inspiration, elle peut courir en Mile (1 :star:). Elle possède un gold de Current Speed pour le Medium / Long et un gold d’accélération d’End Closer. Son unique est un boost de vélocité de seconde moitié de Mid-Race._
  
-- Elle possède 2 bonus de croissance : 20% en :speed: et 10% en :wit:. C’est un combo sympa, qui est toujours utile. Le 20% en Speed est toujours très sympa car il nous permet de jouer avec 2 cartes Speed, surtout qu’elle aura besoin d’une carte Stamina et d’un gold recovery en tant que Pace Chaser Medium.
+- Elle possède 3 bonus de croissance : 10% en :speed:, 10% en :stamina: et 10% en :wit:. C’est un excellent combo, que ce soit en Medium ou Long. Elle utilisera généralement le deck basique de Grand Master : 2 Speed / 2 Wit / Ancestor / 1 Flex. Elle ne peut pas utiliser sa propre carte Wit, cela fait que ses cartes Wit seront généralement Mejiro Ramonu et Sweep Tosho. C'est un point négatif plutôt important vu qu'elle ne peut pas obtenir Daring Strike, un skill important pour les End Closers. De plus, le skill white de Daring Strike, Early Start, n'est pas bon car de puissance trop faible.
  
-- Ses gold skills sont :
+- Ses gold skillls et skills évolués sont :
  
-    - **Determined Descent**, la gold version de _Straight Descent_. C'est un gold d'accélération de Pace Chaser, s'activant à un point random d'une descente random.<br> Le skill est particulièrement situationnel, et n'a d'intérêt que dans les courses ayant une descente courte au début du late-race (mais pas d'autre descente). Ce n'est pas un skill fiable, mais il peut être occasionnellement très puissant sur certaines courses (typiquement, Kyoto med).
+    - **Beautiful Form**, la gold version de _Break the Mold_. C’est un gold de Current Speed qui s’active aléatoirement sur le 3ème corner des courses Medium et Long si l’utilisatrice est en dehors du top 40% (≥4 en CM et ≥5 en LoH).<br>
+    Le skill est très efficace et aura toujours une forte utilité. Il a aussi la durée max (à ce jour) pour un skill de cette puissance.<br>
+    Mr. C.B possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**Soaring Steps**_ est l’évolution de Mr. C.B pour son gold skill **Beautiful Form**. L’évolution améliore la puissance du boost de Current Speed.
  
-    - **Master of Declines**, la gold version de _Downhill Speedster_. C’est un gold de vélocité universel, s’activant aléatoirement dans une descente random.<br>
-    La puissance du skill dépendra de l’hippodrome mais comparé à son autre gold, il aura toujours au moins un peu de valeur. Il se complète bien avec son bonus de croissance en Wit, qui est la stat importante dans les descentes.
+    ::: details Obtention
  
-- Son unique, _**A Warm Cup For You**_, est un boost de vélocité fin de durée réduite. Il s’active en fin de Mid-Race si Mejiro Ryan (Valentine) est dans une descente, tout en étant à moins de 10 mètres de l’uma en tête de course et si elle n'est pas elle-même l’uma en tête de course. Dans les courses Medium, l’unique reçoit un petit boost d’accélération.<br>
-L’unique est situationnel, elle aura besoin d’une descente entre 60% et 66% de la distance de la course. Les hippodromes où l’unique s’active sont : Tokyo 3 400m, Chukyo, les Medium de Kyoto, Hanshin en dessous de 2 200m.<br>
-Ce n’est pas un très bon unique.
+    - Gagner le Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho) ou posséder au moins 2 skills d’accélération<br>
+    - Avoir au moins 150 000 fans.
+ 
+    ::: 
 
-⏩ **Ines Fujin (Valentine)** :
+    - **Encroaching Shadow**, la gold version de Straightaway Spurt. C’est un gold d’accéléraion d’End Closer, s’activant en ligne droite si l’utilisatrice rentre en Last Spurt Mode.<br>
+    Le skill est excellent, surtout en Long où il s’active sur toutes les courses. C’est l’outil d’accélération principal pour les End Closer, et n’est pour l’instant pas obtenable avec un support.<br>
+    Mr. C.B possède deux évolutions pour ce gold skill.<br>
+    <br>
+    - ↪️ **_Spring from the Earth_** est l’une des évolutions de Mr. C.B pour son gold skill **Encroaching Shadow**. L’évolution lui donne un boost de Field of View. Le boost est inutile.
 
-_Ines Fujin (Valentine) est une Front Runner pour le Mile et le Medium. Avec de l’inspiration, elle peut courir en Long et en tant que Pace Chaser (4 :star: pour les 2). Elle possède Concentration et un gold de vélocité de Front Runner. Son unique est un hybride de vélocité et de recovery de Mid-Race_
+    ::: details Obtention
  
-- Elle possède 3 bonus de croissance : 14% en :speed:, 8% en :guts: et 8% en :wit:. C’est un bon combo, bien que ce soit dommage d’avoir le Guts. Le 14% en Speed est suffisant pour jouer avec 2 cartes Speed. Elle n’a pas forcément besoin d’une carte Stamina grâce à son unique, ce qui lui donne une plus grande flexibilité dans ses decks.
+    - Posséder au moins 4 skills d’End Closer.
+    - Avoir au moins 800 Wit.
  
-- Ses gold skills sont :
- 
-    - **Concentration**, la gold version de _Focus_. C’est un gold universel, utilisé principalement sur les Front Runner qui empêche de Late Start s’il s’active, et aide à faire un meilleur départ.<br>
-    C’est un skill obligatoire pour les Front Runner dû à leur besoin d’être à la 1ère position. Les Front Runner adverses l'auront sans doute.
- 
-    - **Crescent Gale**, la gold version de _Front Runner Corners_. C’est un gold de vélocité de Front Runner, qui s’active aléatoirement dans un corner aléatoire si l’utilisatrice est une Front Runner.<br>
-    C’est un bon skill, bien que cher sans hints pour _Front Runner Corners_. Le principal problème est que la différence de puissance entre la version gold et la version white est faible comparé à plein d’autres gold skill.
- 
-- Un des évènements de ses Costume Event peut lui donner Fast Learner, ce qui lui donne 2 chances de le recevoir par carrière.<br>
-Elle possède aussi 2 autres évènements qui sont intéressants. Un autre de ses Costumes Event peut lui donner _Firm Resolve_, et un de ses Date Events vous donne le choix de prendre _Dodging Danger_. Elle possède dans ses skills de base _Groundwork_. Elle possède une excellente liste de white skills pour une Front Runner.
- 
-- Elle possède un Secret Event lié à enchaîner une série de victoires de courses G1 en tant que Front Runner. Si elle fait une série d’au moins 7, elle obtient des hints pour _Early Lead_ et _Front Runner Straightaways_, ainsi que 15 en Speed et Guts. C'est un chouette Secret Event.
- 
-- Son unique, _Fresh☆Palor_, est un hybride de vélocité et de recovery avec une durée accrue. Il s’active en première partie de Mid-Race si Ines Fujin est dans le top 30%.<br>
-C'est un unique sympa, qui lui permet de ne pas être restreint avec une carte Stamina. Il lui permet aussi d’activer automatiquement l’unique héritée de Maruzensky (Summer)
+    :::
 
-#### Pull ou pas ? :
+    - ↪️ _**Dancing Flourish**_ est l’autre évolution de Mr. C.B pour son gold skill **Encroaching Shadow**. Le skill modifie son activation et se spécifie pour les courses Medium. Le skill évolué possède 2 activations différentes : <br>
+    Le skill s'active dans le premier quart du Late-Race ; si cette portion de la course est en ligne droite, l'activation est instantanée. Mais si c'est sur un corner, l'activation est aléatoire dans ce tronçon<br>
+    L’évolution est très bonne, car Encroaching Shadow ne s’active pas si le Late-Race ne se trouve pas sur une ligne droite. Cela lui permet d’être utilisable dans tous les Medium.<br>
+ 
+    ::: details Obtention
+ 
+    - Avoir au moins 2 skills pour le Medium
+    - Avoir au moins 800 Speed.
+ 
+    :::
 
-Non, a moins que l’une d’elle soit votre Oshi
- 
-Mejiro Ryan (Valentine) est trop situationnel, que ce soit pour son unique ou pour **Determined Descent**. Surtout que les 2 ne se complètent pas. Si **Determined Descent** est bon, son unique sera généralement inactivable et l’inverse est aussi vrai.
- 
-Ines Fujin (Valentine) est plutôt bonne. Son unique est sympa et **Concentration** reste plutôt rare et inacessible. Elle possède aussi une bonne liste de white skills importants pour les Front Runners (_Groundwork_, _Dodging Danger_, _Firm Resolve_, _Early Lead_). C’est la meilleure uma de la bannière, mais son problème est que sa compétition est vraiment élevée.
+    :::warning 3ème Skill évolué
 
-Kitasan Black (New Year) est sorti y’a peu de temps, il reste toujours l’excellente Seiun Sky. Elle prend la place de Mihono Bourbon (Valentine) en termes de puissance.
- 
-Ce n’est pas une bannière à pull, à moins que vous ayez besoin d’une Front Runner pour remplacer Mihono Bourbon (Valentine)
+    Les umas qui possède un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. Cela va dépendre des choix de Cygames si on reçoit de les skills en avance ou non
 
+    :::
 
-### Bannière Support à suivre : Biko Pegasus Power SSR & Marvelous Sunday Speed SSR
+ 
+- Mr.C.B possède 2 Secret Events :
 
-⏩**Biko Pegasus** :power: :SSR:
+    - Le premier lui demandera de gagner la Japan Cup et Arima Kinen de l’année classique. Ce sont donc 2 courses en plus. Elle reçoit en récompense 25 de Speed et Guts, 20 Skill Points et des hints pour _Breakin’ Out_.<br>
+    Cela reste un assez bon Event, surtout si vous pouvez faire l'autre Secret Event en même temps
 
-- La carte est équilibrée. A 1LB, elle débloque Skill Point Bonus puis Race Bonus et Fans Bonus à 3LB.
+    - L'autre Secret Event ne peux s'activer que si vous avez sélectionné l'option du bas dans l'évènement aléatoire « A Little Love Story » ; après ça, il faut gagner au moins une course non obligatoire. Ce Secret Event peut se combiner avec le premier. Elle reçoit en récompense 15 d’énergie, 10 de Power et des hints pour Ramp Up.<br>
+    Si l'évènement « A Little Love Story » s’active avant la Japan Cup ou Arima Kinen de l’année classique, il est rentable de faire ces 2 courses en plus.
  
-- Son Unique Effect lui donne 5 de Training Effectiveness, et 3 de Training Effectiveness en plus pour tous les 4 points d’Energie Maximum au-dessus de 100, jusqu’à un maximum de 20 de Training Effectiveness. Ce n’est pas forcément très fort, mais elle a au-moins le 5 de base. C'est un bon effect dans les scénarios où c'est facile de monter l'énergie maximale, Grand Concert n'en fais pas partie.
+- Elle possède aussi 2 white skills importants, _Uma Stan_ qui provient de ses skills à éveiller et _Tail Held High_ qui provient d’un de ses évènements.
  
-- Ses rainbows sont assez bons, car ils sont amplifiés par ses bonus de cross training (Mood Effect, Training Effectiveness, Power et Skill Point Bonus)<br>
-Son cross-training est dépendant de son Unique Effect. Il se complètent bien avec son bon Mood Effect et ses Stats Bonus.
- 
-- Elle propose une liste de 7 hints❗, principalement pour Late Surger et les très bons _Nimble Navigator_ et _Leap Forward_.
- 
-- Son gold skill est **Sharp Arc**, la gold version _Late Surger Corners_. C’est un gold de vélocité de Late Surger, s’activant aléatoirement dans un corner aléatoire si l’utilisatrice est une Late Surger<br>
-C’est un bon skill, bien que cher sans hints pour _Late Surger Corners_. Le principal problème est que la différence de puissance entre la version gold et la version white est faible comparé à plein d’autres gold skill.
+- Son unique, _**Lyrical Journey**_, est un boost de vélocité de durée accrue et de puissance réduite. La puissance de l’unique dans les courses Medium et Long s’améliore un peu si Mr. C.B se trouvent 20 mètres derrière l’uma en première place.<br>
+L’unique s’active en seconde moitié de Mid-Race si Mr. C.B se trouvent en dehors du top 50% (≥5 en CM et ≥ en LoH).<br>
+L'unique est très bon, et lui permet de rattraper le peloton avant le Late-Race.
 
-⏩**Marvelous Sunday** :speed: :ssr:
+⏩ **Twin Turbo** :
 
-- La carte est équilibrée. A 1LB, elle débloque Skill Point Bonus puis Mood Effect à 3LB.
- 
-- Son Unique Effect lui donne 15 de Training Effectiveness quand jauge de bond est pleine.
- 
-- Ses rainbows sont très bons, avec son Friendship Bonus correct et bon Special Priority, mais aussi son très bon Training Effectiveness et son Mood Effect, sans oublier son Speed Bonus, Power Bonus et Skill Point Bonus. Elle donne un peu plus de stats que Kitasan Black.<br>
-Son cross-training est identique à Kitasan Black, donc bons. Elle donne un peu plus de Skill Points et de Speed grâce à ses Stats Bonus.
- 
-::: info Comparaison avec Kitasan Black
+::: warning Review de Twin Turbo
 
-Marvelous Sunday Speed SSR possède autant de Friendship Bonus, Training Effectiveness et Mood Effect. Elle possède Speed Bonus et Skill Point Bonus comparé à un meilleur Special Priority pour Kitasan Black. En termes de statstick, il est compréhensible de penser que Marvelous Sunday puisse être considérée meilleur. Mais je veux mettre en avant l’importance du Special Priority sur toutes une carrière
- 
-Chaque facilité d'entraînement possède un poids de 100, et l’absence de tous les entraînements est un poids de 50. Le Special Priority ajoute du poids sur sa facilité et modifie les pourcentages des autres entraînements mais aussi de l’absence.
- 
-Kitasan Black, avec son Special Priority de 116, ajoute énormément de poids sur la facilité Speed, mais aussi sur le total. Afin de calculer la fréquence d'entraînement, on divise le poids d’une facilité ou de l’absence par le poids total de la carte. Cela fait que Kitasan Black possède un poids de 216 en Speed pour un total de 666.
-Cela fait qu’elle possède 32% de chance de tomber en Speed, 15% de chance pour les autres facilités et 7,5% de chance pour qu’elle soit absente.
-Marvelous Sunday possède 26,8% de chance de tomber en Speed, 16,2% de chance pour les autres facilités et 8% de chance d’absence.
-
-Bien qu’elle donne plus de stats en 1 entraînement, elle donnera généralement moins de Speed car elle ira moins souvent en Speed.
+Twin Turbo est une uma ★, mais la review se concentre sur sa version ★★★
 
 :::
+
+_Twin Turbo est une Front Runner pour le Mile et le Medium. Elle possède un gold de vélocité de Front Runner et un gold d’accélération de Front Runner. Son unique est un boost de vélocité de forte durée et un debuff faible de Current Speed pour Twin Turbo en Last Spurt._
  
-- Elle propose une liste de 8 hints❗, pour le Medium et le Long. Elle possède un très bon Hints Levels et Hint Frequency. Ses hints seront puissants.
+- Elle possède un bonus de croissance : 30% en :speed:. Ce n’est pas si fort que ça. On utilise déjà 2 cartes Speed, ce qui est suffisant pour atteindre le cap. On essayera de la jouer avec une seule carte Speed / 2 Wit / Ancestor et 2 cartes Flex, principalement Guts.
  
-- Son gold skill est **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si elle double une uma.<br>
-Le skill est correct mais sans plus.
+- Ses gold skills et skills évolués sont :
+ 
+    - **Giving It 1 000%**, la gold version de _Mad Dash_. C’est un gold skill de vélocité de Front Runner, qui donne un gros boost pour une forte consommation d’HPs (consomme plus qu’un gold skill de debuff d’HPs mais moins qu'un gold skill de recovery). Le skill dure un peu plus longtemps que les skill de vélocité basique. Le skill s’active aléatoirement dans la première partie du Mid-Race. Cette zone d'activation peut l'aider à sécuriser le lead contest.<br>
+    Twin Turbo possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**1 000% Output !**_ est l’évolution de Twin Turbo pour son gold skill **Giving it 1 000%**. L’évolution améliore la puissance du skill.
+ 
+    ::: details Obtention
+ 
+    - Dans l’évènement « Turbo Engine, Limit Break !! », prenez le premier choix ou avoir au moins 800 Speed
+    - Obtenir le skill Runaway ou posséder au moins 2 skills de Front Runner.
+
+    :::
+ 
+    - **Taking the Lead**, la gold version d’_Early Lead_. C’est un gold d’accélération pour Front Runner. Il s’active dès le début de la course.<br>
+    C’est un très bon skill, les Front Runners ont besoin de beaucoup d’accélération au début de la course pour prendre la première place. Cela lui libère aussi le fait de devoir prendre Mihono Bourbon Wit pour soit prendre une meilleure stats stick ou un autre skill gold.<br>
+    Twin Turbo possède une évolution pour ce gold skill.<br>
+    <br>
+    - ↪️ _**Turbo’s Leadin’ the Charge !**_ est l’évolution de Twin Turbo pour son gold skill **Taking the Lead**. L’évolution améliore la puissance du skill.
+ 
+    ::: details Obtention
+ 
+    - Gagner 3 courses Graded en tant que Front Runner
+    - Posséder au moins 2 skills d’accélération
+ 
+    :::
+ 
+- Twin Turbo possède 4 Secret Events :
+ 
+    - Le premier consiste à gagner le Satsuki Sho. C’est une course qui n’est pas dans ses objectifs. Elle reçoit en récompense 10 dans une stat aléatoire, 75 Skill Points et des hints pour _Up-Tempo_ pour un coût de 15 énergies.
+ 
+    - Le second consiste à gagner le Tokyo Yushun. C’est aussi une course qui n’est pas dans ses objectifs. Les récompenses sont similaires au premier, avec juste les hints pour Up-Tempo remplacé par _Rosy Outlook_.
+ 
+    - Le troisième consiste à gagner le Tanabata Sho. C’est une course dans ses objectifs. En récompense, elle reçoit 3 dans quatres stats aléatoires, 30 Skill Points et un hint pour _Runaway_. Il est important pour l’évolution de l’un des gold skills.
+ 
+    - Le dernier lui demande de gagner l’Arima Kinen (Senior).  C’est une course dans ses objectifs. En récompense, elle reçoit 1 dans toutes les stats, 50 Skill Points, et des hints pour _Deep Breath_ et _Nakayama Racecourse_.
+ 
+    Le 1er et 2nd Secret Event sont très intéressant pour la quantité de Skill Points qu'il donne. Avec les Skill Points donner par les courses, il est totalement possible de faire un minimum de 250 Skill Points.
+ 
+- Son unique, _**Turbo BLAST !**_, est un boost de vélocité de forte durée (13 secondes de durée de base) et faible puissance. Il est aussi un debuff faible de Current Speed pour Twin Turbo à partir du Last Spurt. L’unique s’active à 35% de distance de course si Twin Turbo est en tête et qu’il y est un écart d’au moins 1L avec l’uma en deuxième position. Le debuff de Current Speed s’active seulement si elle a activé la première partie de l’unique, et possède une valeur inférieur à un white skill. Le debuff est minuscule.<br>
+L’unique s'active bien, tant qu'elle n'affrontes pas d'autres Runaway, surtout Silence Suzuka. La durée du boost rends l'unique plutôt puissant, et lui fait un bon gain de distance. Le debuff, bien que faible, se trouvent sur la partie où elle est déjà plus lente de base que toutes les autres stratégies. Tout comme l'anime a pu le démontrer, elle faiit du tout ou rien. 
+
+#### Pull ou pas ? :
+
+On ne pull que pour Mr. C.B. Twin Turbo est une uma ★, elle tombera facilement sur d'autres pull uma. Donc si Mr. C.B est votre Oshi ou que vous êtes un joueur End Closer, c'est une bonne bannière.
+ 
+Mr. C.B est une très bonne uma, l’une des meilleures End Closer sortie depuis le début. Elle est normalement meilleure que Narita Taishin, mais sa propre carte et son gold skill Daring Strike fait que Narita Taishin reste meilleure. Elle devra attendre au moins la prochaine Narita Taishin Wit pour devenir meilleure qu’elle.
+ 
+Twin Turbo est de base une uma 1 étoile, donc il n’est pas nécessaire de pull pour elle immédiatement. Ses gold skills et unique sont bons, et elle est assez régulière en Team Trials, ce qui est bon vu que tout le monde peut l'avoir.
+
+Pullez en fonction de votre besoin pour Mr. C.B.
+
+### Bannière Support à suivre : Mejiro Ramonu Wit SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR & Jungle Pocket Speed SR
+
+::: warning Ce n'est pas forcément la Review Finale
+
+Je pense que beaucoup d'entre vous on vu l'information passé, la bannière de Progenitors and Guides va être potentiellement fusionner avec cette bannière. Si c'est le cas, la review sera modifié dès qu'on aura l'information officielle pour prendre en compte de ce changement. Mais pour donnez une idée de que cela peut apporter, il est possible que je vous conseille de MLB les 2 cartes. Cela deviendrait la meilleur bannière que l'on a vu depuis le début du jeu, pour 2 cartes qui ont durée de vie d'au moins 2 scénarios.
+
+:::
+
+⏩**Mejiro Ramonu** :wit: :SSR:
+
+_Mejito Ramonu Wit SSR est une carte Semi-Spécialiste pour le Mile/Medium._
+ 
+- La carte est backloaded. A 1LB, elle débloque Skill Point Bonus puis Wit Bonus à 3LB et un second Wit Bonus à MLB.
+ 
+- Son Unique Effect lui donne 4 de Training Effectiveness pour chaque skill de vélocité possédé par l’uma, jusqu’à un total de 20 de Training Effectiveness. C’est un Unique Effect puissant mais non optimal. Vous aurez besoin de prendre des skills avant la fin de la run, le plus tôt possible. Cela veut dire que les skills que vous prendrez ne seront pas affectés pour un potentiel Fast Learner.<br>
+Le plus tard pour activer son Unique Effect est le premier été de la carrière. Un point positif est que les uniques de vélocité sont compris dans les skills de vélocité. Les umas avec un unique de vélocité (l'icône de vélocité) n'auront besoin que de 4 skills à prendre.
+ 
+- Ses rainbows sont très bons avec son bon Friendship Bonus et son Special Priority correct, amplifié par son Unique Effect et ses Stats Bonus. Son cross-training est aussi très bon avec son Unique Effect et ses Stats Bonus.
+ 
+- Elle propose une liste de 9 hints❗, principalement pour le Mile et le Medium, et ainsi que _Straightaway Adept_. Elle possède un Hint Level parfait et excellent Hint Frequency. Ses hints seront toujours excellents et sont utiles pour son Unique Effect.<br>
+Hint Levels 4 veut dire deux choses : Le hint donne un skill maxé. Le skill sort de la liste des hints possible des cartes. C'est un énorme confort.
+ 
+- Son gold skill est **Superb Gait**, la gold version de _Graceful Gait_. C’est un gold skill de vélocité pour le Mile/Medium, s’activant aléatoirement en Mid-Race.
+C’est un bon gold skill basique.
+
+⏩**Agnes Tachyon** :power: :sr:
+
+- La carte est backloaded. A 1LB, elle débloque le combo de Hint Level et Hint Frequency puis Skill Point Bonus à MLB.
+ 
+- Son Unique Effect lui donne du Power Bonus et 15 d’Initial Friendship Gauge.
+ 
+- Ses rainbows sont faibles. Elle possède un bon Friendship Bonus et un faible Special Priority. Ils sont un peu amplifiés par ses Stats Bonus. L’absence de Training Effectiveness fait vraiment mal à la carte.<br>
+Son cross-training est basiquement inexistant avec seulement ses Stats Bonus (Power Bonus et Skill Point Bonus).
+ 
+- Elle propose une liste de 9 hints❗, principalement de Pace Chaser et pour le Medium, et l’excellent _Risky Business_. Elle possède un bon Hint Level et Hint Frequency, ses hints seront sympas.
+ 
+- Son premier Chain Event lui donne _Risky Business_. Son dernier Chain Event nous propose de soit prendre 10 énergies, soit de perdre 15 de Power pour 40 de Speed ou l’inverse, perdre 15 de Speed pour 40 de Power.
+
+⏩**Symboli Rudolf** :stamina: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient le combo Race Bonus et Fan Bonus puis Skill Point Bonus à MLB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus et du Stamina Bonus. Cela fait que son Friendship Bonus est en réalité plus élevé que ce que la carte montre. Elle possède 32 de Friendship Bonus.
+ 
+- Ses rainbows sont bons avec ses bons Friendship Bonus et Special Priority, un peu amplifié avec son faible Training Effectiveness et ses Stats Bonus. Elle est un poil moins forte que Mayano Top Gun Stamina SR.<br>
+Son cross-training est faible avec son faible de Training Effectiveness et ses Stats Bonus.
+ 
+- Elle propose une liste de 8 hints❗, principalement pour le Long et skills de debuff. Elle possède un bon Hint Level et Hint Frequency, ses hints seront sympas.<br>
+Elle prends la plce de version R pour build les debuffeuses.
+ 
+- Son dernier Chain Event propose soit _Corner Recovery_ ou _Right Handed_ en fonction de votre choix du premier Chain Event. Le premier choix vous donnera Corner Recovery et le second vous donnera Right Handed.
+
+⏩**Mejiro Dober** :guts: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient du Training Effectiveness puis Guts Bonus à MLB.
+ 
+- Son Unique Effect lui donne 5 de Training Effectiveness et 5 de Race Bonus.
+ 
+- Ses rainbows sont assez bons. Son Friendship Bonus est correct, mais son Specialty Priority est plus faible. Par contre, son Guts Bonus et son Training Effectiveness compensent bien. Ses rainbows sont de même puissance que K.S. Miracle Guts SR.<br>
+Son cross-training est bon grâce à son bon Training Effectiveness. C’est le meilleur des cartes Guts SR en cross-training.
+ 
+- Elle propose une liste de 6 hints, principalement pour le Medium. Elle possède un très bon Hint Level et Hint Frequency. Ses hints seront puissants.
+ 
+- Son dernier Chain Event donne _Kyoto Racecourse_.
+
+⏩**Jungle Pocket** :speed: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient du Mood Effect puis Power Bonus à MLB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus et Skill Point Bonus. Cela fait que son Friendship Bonus est en réalité plus élevé que ce que la carte montre. Elle possède 37,5 de Friendship Bonus.
+ 
+- Ses rainbows sont du même niveau que les autres cartes Speed SR, avec son très bon Friendship Bonus, mais son faible Special Priority. Cependant, ses Stats Bonus (Power Bonus et Skill Point Bonus) compensent un peu.<br>
+Son cross-training est inexistant en dehors de ses Stats Bonus.
+ 
+- Elle propose une liste de 7 hints❗, principalement de Late Surger et d’End Closer. Elle possède un bon Hint Level et du Hint Frequency. Ses hints seront sympas.
+ 
+- Son dernier Chain Event vous donne le choix de prendre 20 d’énergie et du Mood ou de prendre _Straightaways Spurt_.
 
 #### PULL OU PAS
 
-Non.
- 
-Biko Pegasus Power SSR ne possède pas un gold skill assez utile pour décider de la prendre dans votre deck. Ce n’est pas comme Daiichi Ruby Power SSR, qui donne un bon skill, ce qui est la raison de son utilisation.
- 
-Marvelous Sunday Speed SSR est une bonne statstick, mais c’est tout. Son gold skill n’est pas intéressant. C’est une Kitasan Black sans gold skill et sans hints aussi bons. Elle possède une niche en donnant un gold de recovery supplémentaure en étant une carte Speed. Elle peut-être intéressant pour prendre les skills qui consomment de la Stamina même dans les courses Long (Racing Stramina, Risky Business, Mad Dash, Full Throttle, Scarmble).
+Les cartes SR sont peu intéressantes, on va se concentrer sur Mejiro Ramonu Wit SSR.
+
+Avant de pull pour elle, utilisez tous vos free pull (120 normalement), et faites en conséquence. Finir le premier Spark vous donnera au minimum Mejiro Ramonu LB0, vous pourrez décider de faire le 2ème spark en fonction de votre chance et de vos crystaux SSR. L'optimal est de MLB Mejiro Ramonu et de pull Progenitors and Guides LB0 pour avoir le slot de carte flex libre. C'est l'objectif à atteindre, surtout pour les joueurs fortement axé vers le PvP. Perma Borrow l'une des 2 est un mauvais choix, sauf pour les joueurs casu. Elle est pour l'instant la meilleur carte Wit du jeu, principalement en statstick.
+
+Sa durée de vie varie entre 1 et 2,5 scénario en fonction du style de course. Grand Master est le dernier scénario avec 2 cartes Wit obligatoire et dès le Projet l'Arc, on va utiliser 1 carte Wit. Il y aura quand même en PvP, des CM et LoH, où on utilisera 2 cartes Wit pendant l'Arc. Elle deviendra alors cette seconde carte Wit, surtout pour les Late Surger et End Closer. L'avoir vous laissera toujours le slot de Flex libre.
+
+C'est une (très) bonne cible, surtout grâce aux 120 pulls gratuits. Finissez le spark, et voyez si vous tentez un 2e spark en fonction de ce que vous avez eu sur le premier spark.
+
+::: tip Durée de vie de Ramonu Wit en fonction de la stratégie
+
+**Front Runner :** Les Front Runner sont la stratégie qui en ont le moins besoin. Elle peut être remplacé par Aston Machan Wit SSR, qui sort en milieu de Grand Master, si vous préferez prendre le gold skill Concentration. Sur les courses Sprint et Long, Mejiro Ramonu sera remplacé par Aston Machan, le Mile et le Medium va dépendre de l'importance de Concentration.
+
+**Pace Chaser :** Les Pace Chaser utiliseront Ramonu jusqu'à la moitié (peut-être un poil avant) du scénario Projet L'Arc. Elle sera remplacé par Mejiro McQueen Wit SSR. Dans les CM ou LoH où utiliser 2 cartes Wit sera bon, elle sera la seconde carte Wit.
+
+**Late Surger :** Les Late Surger sont la stratégie qui auront le plus besoin de Mejiro Ramonu. Elle sera remplacé à la fin de Projet L'Arc par Satono Diamond Wit SSR.
+
+**End Closer :** C'est le cas le plus spécial. Cela va dépendre de votre comparaison entre Mejiro Ramonu et Mr. C.B. Si vous trouvez que Mejiro Ramonu est la plus importante des 2, la carte durera jusqu'au début U.A.F Ready GO !, le scénario après le Projet L'Arc, en attendant Narita Taishin Wit SSR (qui sera la carte Wit pour les End Closer pendant un très long moment). Si Mr.C.B est la plus importante, elle restera la carte Wit secondaire jusqu'à la fin de L'Arc (dans les CM et LoH à 2 cartes Wit).
+
+:::
 
 ### Vous pouvez consulter les archives des précédentes bannières
 
