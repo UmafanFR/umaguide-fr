@@ -1914,3 +1914,140 @@ La seule carte intéressante est Maruzensky Speed SSR. Elle est à pull seulemen
 Dans les autres cas, skippez la bannière.
 
 :::
+
+## #73 - Mejiro Ramonu Wit SSR, Progenitors and Guides Group SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR, Jungle Pocket Speed SR & Hishi Akebono Power SR
+
+![Image de présentation de la bannière Mejiro Ramonu Wit SSR, Progenitors and Guides Group SSR, Agnes Tachyon Power SR, Symboli Rudolf Stamina SR, Mejiro Dober Guts SR, Jungle Pocket Speed SR & Hishi Akebono Power SR](/public/assets/Gacha-reviews/2026/073_Card-Banner.png)
+
+:::: details REVIEW
+
+⏩**Mejiro Ramonu** :wit: :SSR:
+
+_Mejito Ramonu Wit SSR est une carte Semi-Spécialiste pour le Mile/Medium._
+ 
+- La carte est backloaded. A 1LB, elle débloque Skill Point Bonus puis Wit Bonus à 3LB et un second Wit Bonus à MLB.
+ 
+- Son Unique Effect lui donne 4 de Training Effectiveness pour chaque skill de vélocité possédé par l’uma, jusqu’à un total de 20 de Training Effectiveness. C’est un Unique Effect puissant mais non optimal. Vous aurez besoin de prendre des skills avant la fin de la run, le plus tôt possible. Cela veut dire que les skills que vous prendrez ne seront pas affectés pour un potentiel Fast Learner.<br>
+Le plus tard pour activer son Unique Effect est le premier été de la carrière. Un point positif est que les uniques de vélocité sont compris dans les skills de vélocité. Les umas avec un unique de vélocité (l'icône de vélocité) n'auront besoin que de 4 skills à prendre.
+ 
+- Ses rainbows sont très bons avec son bon Friendship Bonus et son Special Priority correct, amplifié par son Unique Effect et ses Stats Bonus. Son cross-training est aussi très bon avec son Unique Effect et ses Stats Bonus.
+ 
+- Elle propose une liste de 9 hints❗, principalement pour le Mile et le Medium, et ainsi que _Straightaway Adept_. Elle possède un Hint Level parfait et excellent Hint Frequency. Ses hints seront toujours excellents et sont utiles pour son Unique Effect.<br>
+Hint Levels 4 veut dire deux choses : Le hint donne un skill maxé. Le skill sort de la liste des hints possible des cartes. C'est un énorme confort.
+ 
+- Son gold skill est **Superb Gait**, la gold version de _Graceful Gait_. C’est un gold skill de vélocité pour le Mile/Medium, s’activant aléatoirement en Mid-Race.
+C’est un bon gold skill basique.
+
+⏩**Progenitors and Guides** :group: :SSR:
+
+_Progenitors and Guides est une carte scénario pour Grand Masters._ 
+
+- La carte, bien que techniquement backloaded, est utilisable dès LB0. A 1LB, elle débloque Stamina Bonus puis Training Effectiveness à 3LB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus, 15 de Mood Effect et Skill Point Bonus quand sa jauge est pleine. Cela fait que son Friendship Bonus est au final de 32 ce qui est bon.<br>
+Sur Grand Masters, après un entraînement avec elle, vous pouvez déclencher un événement récurrent qui vous donne le choix entre 3 Fragments, mais aussi le buff Pure Passion, qui lui permet de faire à nouveau des rainbow. Ses 2 évènements d'après-entraînement arriveront plus souvent avec l'utilisation du Goddess's Wisdom de Godolphin Barb (Bleu), qui améliore les chances des évènements d'après-entraînement.
+ 
+- Elle possède un bon Friendship Bonus, un bon Training Effectiveness, un peu de Mood Effect et une bonne quantité de Stat Bonus (Speed Bonus / Power Bonus / Skill Point Bonus et Stamina Bonus). Cela fait que ses rainbows et cross-training sont plutôt puissants.
+ 
+- Elle possède Event Recovery et Event Effectiveness, dû même niveau que les autres cartes Group. Ses évènements seront tout simplement plus puissants.
+ 
+- Progenitors and Guides possède 5 Rendez-vous. Le dernier rendez-vous nous donne le gold skill **Divine Speed**, la gold version de _High Speed_. C’est un skill de Current Speed et de recovery universelle, s’activant aléatoirement en seconde moitié de course.<br>
+Le skill est excellent et aura toujours de la valeur. Ne ratez jamais les rendez-vous.
+ 
+- La carte possède une excellente liste de skills, surtout pour leur qualité. Elle donne _Uma Stan_ et _Straightaway Adept_ avec l’un des rendez-vous, ce qui fait qu’elle devient la meilleure carte pour obtenir et farm _Uma Stan_.  Elle donne aussi _Productive Plan_, _Countermeasure_ et _All I’ve Got_ dans ses rendez-vous.<br>
+Dans ses évènements aléatoires, vous pourrez obtenir _Ramp Up_, _Sprint Corners_, _Long Straightaways_ et un choix entre _Corner Adept_, _Mile Corners_ et _Medium Corners_.
+
+⏩**Agnes Tachyon** :power: :sr:
+
+- La carte est backloaded. A 1LB, elle débloque le combo de Hint Level et Hint Frequency puis Skill Point Bonus à MLB.
+ 
+- Son Unique Effect lui donne du Power Bonus et 15 d’Initial Friendship Gauge.
+ 
+- Ses rainbows sont faibles. Elle possède un bon Friendship Bonus et un faible Special Priority. Ils sont un peu amplifiés par ses Stats Bonus. L’absence de Training Effectiveness fait vraiment mal à la carte.<br>
+Son cross-training est basiquement inexistant avec seulement ses Stats Bonus (Power Bonus et Skill Point Bonus).
+ 
+- Elle propose une liste de 9 hints❗, principalement de Pace Chaser et pour le Medium, et l’excellent _Risky Business_. Elle possède un bon Hint Level et Hint Frequency, ses hints seront sympas.
+ 
+- Son premier Chain Event lui donne _Risky Business_. Son dernier Chain Event nous propose de soit prendre 10 énergies, soit de perdre 15 de Power pour 40 de Speed ou l’inverse, perdre 15 de Speed pour 40 de Power.
+
+⏩**Symboli Rudolf** :stamina: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient le combo Race Bonus et Fan Bonus puis Skill Point Bonus à MLB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus et du Stamina Bonus. Cela fait que son Friendship Bonus est en réalité plus élevé que ce que la carte montre. Elle possède 32 de Friendship Bonus.
+ 
+- Ses rainbows sont bons avec ses bons Friendship Bonus et Special Priority, un peu amplifié avec son faible Training Effectiveness et ses Stats Bonus. Elle est un poil moins forte que Mayano Top Gun Stamina SR.<br>
+Son cross-training est faible avec son faible de Training Effectiveness et ses Stats Bonus.
+ 
+- Elle propose une liste de 8 hints❗, principalement pour le Long et skills de debuff. Elle possède un bon Hint Level et Hint Frequency, ses hints seront sympas.<br>
+Elle prends la plce de version R pour build les debuffeuses.
+ 
+- Son dernier Chain Event propose soit _Corner Recovery_ ou _Right Handed_ en fonction de votre choix du premier Chain Event. Le premier choix vous donnera Corner Recovery et le second vous donnera Right Handed.
+
+⏩**Mejiro Dober** :guts: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient du Training Effectiveness puis Guts Bonus à MLB.
+ 
+- Son Unique Effect lui donne 5 de Training Effectiveness et 5 de Race Bonus.
+ 
+- Ses rainbows sont assez bons. Son Friendship Bonus est correct, mais son Specialty Priority est plus faible. Par contre, son Guts Bonus et son Training Effectiveness compensent bien. Ses rainbows sont de même puissance que K.S. Miracle Guts SR.<br>
+Son cross-training est bon grâce à son bon Training Effectiveness. C’est le meilleur des cartes Guts SR en cross-training.
+ 
+- Elle propose une liste de 6 hints, principalement pour le Medium. Elle possède un très bon Hint Level et Hint Frequency. Ses hints seront puissants.
+ 
+- Son dernier Chain Event donne _Kyoto Racecourse_.
+
+⏩**Jungle Pocket** :speed: :sr:
+
+- La carte est backloaded. A 1LB, elle obtient du Mood Effect puis Power Bonus à MLB.
+ 
+- Son Unique Effect lui donne 10 de Friendship Bonus et Skill Point Bonus. Cela fait que son Friendship Bonus est en réalité plus élevé que ce que la carte montre. Elle possède 37,5 de Friendship Bonus.
+ 
+- Ses rainbows sont du même niveau que les autres cartes Speed SR, avec son très bon Friendship Bonus, mais son faible Special Priority. Cependant, ses Stats Bonus (Power Bonus et Skill Point Bonus) compensent un peu.<br>
+Son cross-training est inexistant en dehors de ses Stats Bonus.
+ 
+- Elle propose une liste de 7 hints❗, principalement de Late Surger et d’End Closer. Elle possède un bon Hint Level et du Hint Frequency. Ses hints seront sympas.
+ 
+- Son dernier Chain Event vous donne le choix de prendre 20 d’énergie et du Mood ou de prendre _Straightaways Spurt_.
+
+⏩**Hishi Akebono** :power: :sr:
+
+_Hishi Abebono Power SR est une carte spécialiste pour le Sprint._
+ 
+- La carte est backloaded. A 1LB, elle obtient Initial Friendship Gauge puis Power Bonus à MLB.
+ 
+- Son Unique Effect lui donne 5 de Training Effectiveness et Skill Point Bonus.
+ 
+- Elle possède un faible Friendship Bonus, un bon Special Priority et un excellent Mood Effect. Ses rainbows sont correct, mais son cross-training est très bon. Elle devient la meilleure carte Power SR en cross-training et comparable avec le top pour les rainbows.
+ 
+- Elle propose une liste de 7 hints❗, principalement pour la frontline en Sprint. Elle possède un très bon Hint Levels et Hint Frequency. Ses hints seront puissants.
+ 
+- Son dernier Chain Event nous donne le choix entre 15 Power, 10 Guts et _Sprint Straightawys_ contre 20 Energy et 20 Skill Points.
+
+#### PULL OU PAS
+
+Oui, c’est la meilleure bannière que l’on a eu depuis le début du jeu.
+
+Outre Hishi Akebono Power et Symbole Rudolf Stamina SR, les autres cartes SR sont peu intéressantes. Symbole Rudolf Stamina SR remplace sa carte R pour la création de debuffeuses. Hishi Akebono Power SR est une bonne statstick SR. Si on prenait seulement ce compartiment, elle serait la meilleure carte Power SR du jeu. Même en ajoutant les skills, elle reste dans le top des cartes Power SR. C’est une bonne carte pour les personnes qui débutent.
+
+Mejiro Ramonu Wit SSR est pour l’instant la meilleure carte Wit dans le jeu, bien que ce ne soit pas un gros power creep. Sa durée de vie varie entre 1 et 2,5 scénario en fonction du style de course. Grand Master est le dernier scénario avec 2 cartes Wit obligatoire (et encore, il est possible d'utiliser une seule carte Wit) et dès le Projet l'Arc, on va utiliser 1 carte Wit. Il y aura quand même en PvP, des CM et LoH, où on utilisera 2 cartes Wit pendant l'Arc. Elle deviendra alors cette seconde carte Wit, surtout pour les Late Surger et End Closer. L'avoir vous laissera toujours le slot de Flex libre dans le futur
+
+::: tip Durée de vie de Ramonu Wit en fonction de la stratégie
+
+**Front Runner :** Les Front Runner sont la stratégie qui en ont le moins besoin. Elle peut être remplacé par Aston Machan Wit SSR, qui sort en milieu de Grand Master, si vous préferez prendre le gold skill Concentration. Sur les courses Sprint et Long, Mejiro Ramonu sera remplacé par Aston Machan, le Mile et le Medium va dépendre de l'importance de Concentration.
+
+**Pace Chaser :** Les Pace Chaser utiliseront Ramonu jusqu'à la moitié (peut-être un poil avant) du scénario Projet L'Arc. Elle sera remplacé par Mejiro McQueen Wit SSR. Dans les CM ou LoH où utiliser 2 cartes Wit sera bon, elle sera la seconde carte Wit.
+
+**Late Surger :** Les Late Surger sont la stratégie qui auront le plus besoin de Mejiro Ramonu. Elle sera remplacé à la fin de Projet L'Arc par Satono Diamond Wit SSR.
+
+**End Closer :** C'est le cas le plus spécial. Cela va dépendre de votre comparaison entre Mejiro Ramonu et Mr. C.B. Si vous trouvez que Mejiro Ramonu est la plus importante des 2, la carte durera jusqu'au début U.A.F Ready GO !, le scénario après le Projet L'Arc, en attendant Narita Taishin Wit SSR (qui sera la carte Wit pour les End Closer pendant un très long moment). Si Mr.C.B est la plus importante, elle restera la carte Wit secondaire jusqu'à la fin de L'Arc (dans les CM et LoH à 2 cartes Wit).
+
+:::
+
+Progenitors and Guides est une carte obligatoire à avoir. Premièrement, c’est une carte scénario et il faut toujours posséder la carte scénario pour libérer le slot de Flex. Deuxièmement, la carte possède une longue durée de vie pour les decks Parents.
+ 
+Outre que pendant le scénario après Grand Masters, Projet L’Arc, on continuera de faire nos parents sur Grand Masters, Progenitors and Guides restera dans nos decks parents même après. Elle est la meilleure carte pour loop Uma Stan, en plus de donner d’autres skills tout aussi utile et important. Cela est aussi dû au fait qu’en tant que carte Group (c’est la même chose pour les cartes Pal), l’auto-training fera tous les rendez-vous.
+
+C’est une bannière à pull, car comme dit plus haut, c’est probablement la meilleure bannière que l’on a eu depuis le début. Le minimum à avoir est Mejiro Ramonu Wit SSR MLB et Progenitors and Guides LB0. Si vous pouviez atteindre MLB  pour Progenitors, sans utiliser trop de carats, cela serait excellent car la carte devient bien meilleure à MLB.avec son Training Effectiveness.
+
+::::
