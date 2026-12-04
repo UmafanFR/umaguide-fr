@@ -322,7 +322,7 @@ _Hishi Abebono Power SR est une carte spécialiste pour le Sprint._
 
 Oui, c’est la meilleure bannière que l’on a eu depuis le début du jeu.
 
-Outre Hishi Akebono Power et Symbole Rudolf Stamina SR, les autres cartes SR sont peu intéressantes. Symbole Rudolf Stamina SR remplace sa carte R pour la création de debuffeuses. Hishi Akebono Power SR est une bonne statstick SR. Si on prenait seulement ce compartiment, elle serait la meilleure carte Power SR du jeu. Même en ajoutant les skills, elle reste dans le top des cartes Power SR. C’est une bonne carte pour les personnes qui débutent.
+Outre Hishi Akebono Power et Symboli Rudolf Stamina SR, les autres cartes SR sont peu intéressantes. Symbole Rudolf Stamina SR remplace sa carte R pour la création de debuffeuses. Hishi Akebono Power SR est une bonne statstick SR. Si on prenait seulement ce compartiment, elle serait la meilleure carte Power SR du jeu. Même en ajoutant les skills, elle reste dans le top des cartes Power SR. C’est une bonne carte pour les personnes qui débutent.
 
 Mejiro Ramonu Wit SSR est pour l’instant la meilleure carte Wit dans le jeu, bien que ce ne soit pas un gros power creep. Sa durée de vie varie entre 1 et 2,5 scénario en fonction du style de course. Grand Master est le dernier scénario avec 2 cartes Wit obligatoire (et encore, il est possible d'utiliser une seule carte Wit) et dès le Projet l'Arc, on va utiliser 1 carte Wit. Il y aura quand même en PvP, des CM et LoH, où on utilisera 2 cartes Wit pendant l'Arc. Elle deviendra alors cette seconde carte Wit, surtout pour les Late Surger et End Closer. L'avoir vous laissera toujours le slot de Flex libre dans le futur
 
@@ -340,15 +340,21 @@ Mejiro Ramonu Wit SSR est pour l’instant la meilleure carte Wit dans le jeu, b
 
 Progenitors and Guides est une carte obligatoire à avoir. Premièrement, c’est une carte scénario et il faut toujours posséder la carte scénario pour libérer le slot de Flex. Deuxièmement, la carte possède une longue durée de vie pour les decks Parents.
  
-Outre que pendant le scénario après Grand Masters, Projet L’Arc, on continuera de faire nos parents sur Grand Masters, Progenitors and Guides restera dans nos decks parents même après. Elle est la meilleure carte pour loop Uma Stan, en plus de donner d’autres skills tout aussi utile et important. Cela est aussi dû au fait qu’en tant que carte Group (c’est la même chose pour les cartes Pal), l’auto-training fera tous les rendez-vous.
+Outre le fait que pendant le scénario après Grand Masters, Projet L’Arc, on continuera de faire nos parents sur Grand Masters, Progenitors and Guides restera dans nos decks parents même après. Elle est la meilleure carte pour loop Uma Stan, en plus de donner d’autres skills tout aussi utile et important. Cela est aussi dû au fait qu’en tant que carte Group (c’est la même chose pour les cartes Pal), l’auto-training fera tous les rendez-vous.
 
-C’est une bannière à pull, car comme dit plus haut, c’est probablement la meilleure bannière que l’on a eu depuis le début. Le minimum à avoir est Mejiro Ramonu Wit SSR MLB et Progenitors and Guides LB0. Si vous pouviez atteindre MLB  pour Progenitors, sans utiliser trop de carats, cela serait excellent car la carte devient bien meilleure à MLB.avec son Training Effectiveness.
+C’est une bannière à pull, car comme dit plus haut, c’est probablement la meilleure bannière que l’on a eu depuis le début. Le minimum à avoir est Mejiro Ramonu Wit SSR MLB et Progenitors and Guides LB0. Si vous pouviez atteindre MLB  pour Progenitors, sans utiliser trop de carats, cela serait excellent car la carte devient bien meilleure à MLB avec son Training Effectiveness. Les 120 free pull nnous aident pas mal pour atteindre cet objectif.
 
 ---
 
 # Bannières à suivre (14 Décembre 23h)  
 
 ![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/074_Banners_early_preview.jpg)
+
+::: warning Potentiel changement
+
+On veut vous donnez la review de la bannière actuelle le plus tôt possible. Cela fait que Yamakyu n'a pas vérifié cette review. Il est possible qu'il y est des changements, pour améliorer la review.
+
+:::
 
 ### Bannière Umamusume à suivre : Daiichi Ruby ★★★
 
