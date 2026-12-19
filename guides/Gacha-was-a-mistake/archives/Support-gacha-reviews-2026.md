@@ -2051,3 +2051,27 @@ Outre que pendant le scénario après Grand Masters, Projet L’Arc, on continue
 C’est une bannière à pull, car comme dit plus haut, c’est probablement la meilleure bannière que l’on a eu depuis le début. Le minimum à avoir est Mejiro Ramonu Wit SSR MLB et Progenitors and Guides LB0. Si vous pouviez atteindre MLB  pour Progenitors, sans utiliser trop de carats, cela serait excellent car la carte devient bien meilleure à MLB.avec son Training Effectiveness.
 
 ::::
+
+## #74 - Oguri Cap Wit SSR & Sirius Symboli Wit SSR (rerun)
+
+![Image de présentation de la bannière Oguri Cap Wit SSR & Sirius Symboli Wit SSR (rerun)](/public/assets/Gacha-reviews/2026/074_Card-Banner.png)
+
+::: details REVIEW
+
+⏩**Oguri Cap** :wit: :SSR:
+
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_62-yaeno-muteki-guts-ssr-oguri-cap-wit-ssr)
+
+⏩**Sirious Symboli** :wit: :SSR:
+
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_40-symboli-rudolf-stamina-ssr-sirius-symboli-wit-ssr)
+
+#### PULL OU PAS
+
+Non.
+
+Oguri Cap reste une carte intéressante en borrow pour les Pace Chaser en Medium, mais elle n'est pas à pull. Seul les Late Surger peuvent avoir une raison de borrow Sirius Symboli Wit SSR, surtout car elle n'ont pas une bonne carte Wit. Les 2 cartes sont obsolètes.
+
+Ne pullez pas sur cette bannière.
+
+:::

@@ -2170,3 +2170,79 @@ Twin Turbo est de base une uma 1 étoile, donc il n’est pas nécessaire de pul
 Pullez en fonction de votre besoin pour Mr. C.B.
 
 ::::
+
+## #74 - Daiichi Ruby ★★★
+
+![Image de présentation de la bannière Daiichi Ruby](/public/assets/Gacha-reviews/2026/074_Uma-Banner.png)
+
+:::: details REVIEW
+
+⏩ **Daiichi Ruby** :
+
+_Daiichi Ruby est une Late Surger pour le Sprint et le Mile. Elle peut aussi courir parfaitement en tant qu’End Closer. Avec de l’inspiration, elle peut courir en Medium et en tant que Pace Chaser (4 étoiles et 1 étoile). Elle possède un gold hybride de vélocité et de debuff et un gold d’accélération pour le Sprint et le Mile. Son unique est un boost de Current Speed de fin de Mid-Race._
+ 
+- Elle possède 2 bonus de croissance : 20% en :power: et 10% en :wit:. C’est un puissant combo, qui lui permet de jouer une carte Guts en Flex (Le deck pendant Grand Master est généralement 2 Speed / 2 Wit / Progenitors and Guide Group SSR / Flex).
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Vying for the Throne**, la gold version de _Creeping Pressure_. C’est un gold skill de vélocité et de debuff de Current Speed de Late Surger. Il s’active aléatoirement dans le Final Corner si l’utilisatrice ne se trouve pas dans le top 40%. Le debuff de Current Speed s’applique sur les 3 umas devant et derrière l’utilisatrice.<br>
+    Le skill est puissant, et aura toujours de l’utilité (sauf dans les CM où les debuffs seront désactivés). En Sprint et Mile, le skill peut créer du carry-over, ce qui rend le skill encore plus fort.
+ 
+    - ↪️ _**Ever Graceful**_ est l’une des évolutions de Daiichi Ruby pour **Vying for the Throne**. L’évolution améliore la puissance du boost de vélocité.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : pendant l’évènement à choix « No Weakness Is Permitted », prenez le premier choix et obtenez le bon résultat (le hint Pumped + 10 Energy + 20 Guts). Ou alors, avoir au moins 800 de Power
+    - Posséder au moins 2 skills de Late Surger
+    - Posséder au moins 3 skills de vélocité
+ 
+    :::
+ 
+    - ↪️ _**My Clan’s Code of Honor**_ est l’autre évolution de Daiichi Ruby pour **Vying for the Throne**. Le skill change complètement et devient un puissant boost de Current Speed. Le skill s’active seulement dans les courses Sprint, toujours aléatoirement dans le Final Corner si Daiichi Ruby n’est pas dans le top 40%. Le boost devient plus puissant si Daiichi Ruby ne rush pas pendant la course.<br>
+    C’est une bonne évolution, qui aura toujours de l’utilité pour Daiichi Ruby. Cela lui permet d’être joué en tant qu’End Closer en Sprint.
+ 
+    ::: details Obtention
+ 
+    - Ne rater aucun entraînement pendant la run ou activer 3 évènements qui améliore le Mood.
+    - Avoir au moins 800 Wit
+ 
+    :::
+
+    :::warning 3ème Skill évolué
+
+    Les umas qui possède un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. _**My Clan's Code of Honor**_ est le 3ème skill évolué de Daiichi Ruby, vous ne pourez l'obtenir que plus tard.
+
+    :::
+
+    - **Lightning Surge**, la gold version de _Leap Forward_. C'est un gold d’accélération pour le Sprint et le Mile, qui s’active en Late-Race si l’utilisatrice est dans le bottom 50% et si elle entreprend de tenter un dépassement.<br>
+    C’est un excellent skill d’accélération, fiable pour les Late Surgers et les End Closers. Comparé à **Encroaching Shadow**, et à supposer que le timing soit parfait ou presque, Lightning Surge sera plus puissant dû à sa durée 2 fois plus longue (plus proche de 2,2 fois).
+ 
+    - ↪️ _**Always the Most Brilliant**_ est l’évolution de Daiichi Ruby pour **Lightning Surge**. L’évolution obtient un debuff de Current Speed sur l’uma la plus proche qui la devance.<br>
+    Ce n’est pas incroyable, mais c’est utile pour les skills qui requiert de dépasser une ou plusieurs umas, pour faciliter ce premier dépassement.
+ 
+    ::: details Obtention
+ 
+    - Gagner au moins 2 courses G1 Sprint ou 2 course G1 Mile
+    - Posséder au moins 2 skills Sprint ou 2 skills Mile
+ 
+    :::
+ 
+- Daiichi Ruby possède 1 Secret Event :
+ 
+    - Elle le débloque si elle gagne Hanshin Juvenviles Fillies, Oka Sho, NHK Mile Cup, Takamatsunomiya Kinen, Victoria Mile, Yasuda Kinen (Senior), Sprinters Stakes (Seniors) et Mile Championship (Senior). Elle obtient en récompense 20 en Speed, Power, Guts, et Wit, mais aussi 15 Skill Points et des hints pour _Sprint Corners_, _Mile Corners_, et _Outer Swell_.<br>
+    L'événement demande de courir 3 courses en plus. L’évènement n’est pas très rentable.
+ 
+- Son unique, _**Ever Supreme**_ (le nom est incroyable), est un boost de Current Speed et un faible debuff de Current Speed pour les 4 umas en tête. L’unique s’active en fin de Mid-Race / début de Late-Race, si Daiichi Ruby est entre le bottom 60% et le bottom 90% (≥5 n ≤8 en CM / ≥7 n ≤11 en LoH) et si Daiichi Ruby ne Rush pas.<br>
+L’unique est fort et possède aussi de l’utilité pour son équipe. Bien que le debuff soit faible, il se combine bien avec _**Ever Graceful**_ (**Vying for the Throne**).
+
+#### Pull ou pas ? :
+
+Si elle est votre Oshi, ou que vous voulez une bonne uma Sprint / Mile pour le PvP, oui.
+ 
+Daiichi Ruby est forte de base en tant qu’Ace, mais elle est aussi forte en tant que Debufeuse avec ses skills d’Ace. Son combo de bonus est aussi très utile, lui laissant du choix pour son Flex, que ce soit pour accentuer son côté Debuffeuse ou Ace.
+ 
+Tous les éléments de son kit se complètent bien et créent des synergies entre eux. _**Ever Graceful**_ peut gâcher un peu son boost de Target Speed, mais _**Always the Most Brilliant**_ est là pour l’aider avec son boost d’accélération., Les 2 avec l’unique _**Ever Supreme**_ aide ses alliés. Elle peut aussi décider de jouer plus en Solo Ace en Sprint avec _**My Clan’s Code of Honor**_ si vous voulez la jouer en End Closer.
+ 
+Daiichi Ruby est une uma complète, que ce soit en tant qu’Ace mais aussi coéquipière pour le PvP. C’est une bonne uma à pull.
+
+::::
