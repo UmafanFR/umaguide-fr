@@ -185,28 +185,28 @@ _Symboli Kris S est une Late Surger pour le Long. Elle court parfaitement en Med
  
 - Ses gold skills et skills évolués sont :
  
-    - **Claw Forward**, la gold version de _Scramble_. C’est un skill d’accélération de Late Surger pour le Long. Il s’active si l’uma rentre en Last Spurt Mode et qu’elle se trouve dans le bottom 60%. Le skill consomme de la stamina (plus qu’un white skill de recovery).<br>
+    - **Claw Forward**, la gold version de _Scramble_. C’est un skill d’accélération de Late Surger pour le Long. Il s’active si l’uma rentre en Last Spurt Mode et qu’elle se trouve dans le bottom 60%. Si les conditions sont remplis, il s'active instantanément en Late-Race. Le skill consomme de la stamina (plus qu’un white skill de recovery).<br>
     C’est un skill obligatoire si vous voulez jouer des Late Surgers en Long. Sans ce skill, les Late Surgers resteront plus faibles que les autres stratégies.
  
-    - _**Simple and Sturdy**_ est l’évolution de Symboli Kris S pour son gold skill **Claw Forward**. Sur l’hippodrome de Nakayama, le debuff Stamina du skill devient un recovery. C’est une mauvaise évolution, l’évolution s’active sur seulement 3 courses pour 15 courses Long possible (12 si on enlève le Dirt).
+    - ↪️ _**Simple and Sturdy**_ est l’évolution de Symboli Kris S pour son gold skill **Claw Forward**. Sur l’hippodrome de Nakayama, principalement pour l'Arima Kinen, le debuff Stamina du skill devient un recovery. C’est une mauvaise évolution, l’évolution s’active sur seulement 3 courses pour 15 courses Long possible (12 si on enlève le Dirt).
  
     ::: details Obtention
  
-    -Gagner Tenno Sho Autumn (Classic et Senior) et Arima Kinen (Classic et Senior) ou avoir au moins 800 Power.
-    -Posséder au moins 2 skills de Late Surger.
+    - Gagner Tenno Sho Autumn (Classic et Senior) et Arima Kinen (Classic et Senior) ou avoir au moins 800 Power.
+    - Posséder au moins 2 skills de Late Surger.
  
     :::
  
     - **Sure Shot**, la gold version de _Locked On_. C’est un gold de vélocité pour le Long, s’activant aléatoirement en seconde moitié de Mid-Race si l’utilisatrice n’est pas dans le top 40%.<br>
-    C’est un skill de vélocité basique, qui a une possibilité de créer du carry-over, bien que rare.
+    C’est un skill de vélocité basique, qui a une possibilité de créer du carry-over.
  
-    - _**Imposing Innovation**_ est l’évolution de Symboli Kris S pour son gold skill **Sure Shot**. L’évolution obtient de la recovery.
+    - ↪️ _**Imposing Innovation**_ est l’évolution de Symboli Kris S pour son gold skill **Sure Shot**. L’évolution obtient de la recovery de la même puissance qu'un white skill.
  
     ::: details Obtention
  
-    -Pendant l’évènement à choix « Charge ! Shopping Street Sale », prenez le second choix et obtenez le bon résultat (Long Straightaway + 20 Stamina) ou avoir au moins 600 Stamina
-    -Posséder au moins 2 skills pour le Long ou posséder au moins 2 skills pour le Medium
-    -Posséder au moins 2 skills de recovery
+    - Il y a 2 conditions possible. Pendant l’évènement à choix « Charge ! Shopping Street Sale », prenez le second choix et obtenez le bon résultat (Long Straightaway + 20 Stamina). Ou alors, avoir au moins 600 Stamina
+    - Posséder au moins 2 skills pour le Long ou 2 skills pour le Medium
+    - Posséder au moins 2 skills de recovery
  
     :::
  
