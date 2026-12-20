@@ -2246,3 +2246,60 @@ Tous les éléments de son kit se complètent bien et créent des synergies entr
 Daiichi Ruby est une uma complète, que ce soit en tant qu’Ace mais aussi coéquipière pour le PvP. C’est une bonne uma à pull.
 
 ::::
+
+## #75 - Symboli Kris S ★★★
+
+![Image de présentation de la bannière Symboli Kris S](/public/assets/Gacha-reviews/2026/075_Uma-Banner.png)
+
+:::: details REVIEW
+
+⏩ **Symboli Kris S** :
+
+_Symboli Kris S est une Late Surger pour le Long. Elle court parfaitement en Medium et en tant que Pace Chaser. Elle possède un gold d’accélération de Late Surger pour le Long et un gold de vélocité pour le Long. Son unique est un boost de vélocité de Mid-Race._
+ 
+- Elle possède 2 bonus de croissance : 15% en :stamina: et 15% en :power:. C’est un bon combo pour une uma Long. Son deck pendant Grand Masters sera principalement 2 Speed / Super Creek / 2 Wit / Progenitors and Guides. Elle ne possède pas de gold de recovery et possède un skill qui lui consomme pas mal d’HP, utiliser Super Creek est presque une obligation pour le Long.
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Claw Forward**, la gold version de _Scramble_. C’est un skill d’accélération de Late Surger pour le Long. Il s’active si l’uma rentre en Last Spurt Mode et qu’elle se trouve dans le bottom 60%. Si les conditions sont remplis, il s'active instantanément en Late-Race. Le skill consomme de la stamina (plus qu’un white skill de recovery).<br>
+    C’est un skill obligatoire si vous voulez jouer des Late Surgers en Long. Sans ce skill, les Late Surgers resteront plus faibles que les autres stratégies.
+ 
+    - ↪️ _**Simple and Sturdy**_ est l’évolution de Symboli Kris S pour son gold skill **Claw Forward**. Sur l’hippodrome de Nakayama, principalement pour l'Arima Kinen, le debuff Stamina du skill devient un recovery. C’est une mauvaise évolution, l’évolution s’active sur seulement 3 courses pour 15 courses Long possible (12 si on enlève le Dirt).
+ 
+    ::: details Obtention
+ 
+    - Gagner Tenno Sho Autumn (Classic et Senior) et Arima Kinen (Classic et Senior) ou avoir au moins 800 Power.
+    - Posséder au moins 2 skills de Late Surger.
+ 
+    :::
+ 
+    - **Sure Shot**, la gold version de _Locked On_. C’est un gold de vélocité pour le Long, s’activant aléatoirement en seconde moitié de Mid-Race si l’utilisatrice n’est pas dans le top 40%.<br>
+    C’est un skill de vélocité basique, qui a une possibilité de créer du carry-over.
+ 
+    - ↪️ _**Imposing Innovation**_ est l’évolution de Symboli Kris S pour son gold skill **Sure Shot**. L’évolution obtient de la recovery de la même puissance qu'un white skill.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possible. Pendant l’évènement à choix « Charge ! Shopping Street Sale », prenez le second choix et obtenez le bon résultat (Long Straightaway + 20 Stamina). Ou alors, avoir au moins 600 Stamina
+    - Posséder au moins 2 skills pour le Long ou 2 skills pour le Medium
+    - Posséder au moins 2 skills de recovery
+ 
+    :::
+ 
+- Symboli Kris S possède 1 Secret Event :
+ 
+    Elle le débloque si elle gagne au moins 7 courses G1, avec en récompense 10 de Stamina et Power, et un hint pour Corner Adept. Si elle en gagne au moins 9, les récompenses s'améliorent en passant à 15 de Stamina et Power et l’ajout d’un hint pour Nimble Navigator.<br>
+    Elle possède de base 7 G1 dans sa carrière, il faudrait faire 2 G1 en plus. Son Secret Event est surtout bon pour les hints. Il n’est pas nécessaire d’aller chercher Nimble Navigator, surtout si vous pouvez l’avoir en inspiration ou par hints de support.
+ 
+- Son unique, _**Mission : Triumph**_, est un boost de vélocité, qui a une variation avec une durée améliorée. L’unique s’active après 40% de course parcouru si Symboli Kris S n’est pas dans un corner et qu’elle se trouve entre le top 40% et le bottom 20% (≥4 n ≤7 en CM / ≥5 n ≤10 en LoH). La version améliorée s’active si, avec toutes les autres conditions, elle se trouve dans une descente.<br>
+L’unique est plutôt basique, bien qu’il reste très sympa pour son activation en Mid-Race.
+
+#### Pull ou pas ? :
+
+Seulement si elle est votre Oshi ou que vous êtes un spécialiste Late Surger.
+ 
+Symboli Kris S est une uma basique, qui devient bonne grâce à Claw Forward qui est dans son kit. Elle n’est pas aussi forte que Satono Diamond (New Year) mais elle devient la 2ème meilleure Late Surger en Long.
+ 
+Le choix de la pull ou pas va aussi dépendre de la composition de team que vous préférez en PvP. Si vous jouez 3 aces, c’est un bon choix. Mais si vous jouez un seul Ace avec 2 debuffeurs ou 2 Ace avec un debuffeur, il serait mieux de la skip. Comme dit plus haut, elle est pour l’instant la deuxième meilleur Late Surger pour le Long, mais pendant Grand Master, une autre uma (Sakura Laurel) sortira pour prendre la première place à Satono Diamond (New Year), ce qui sortira Symboli Kris S de vos équipes.
+
+::::
