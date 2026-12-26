@@ -1,5 +1,5 @@
 ---
-title: Gacha - Daiichi Ruby ★★★ // Oguri Cap Wit SSR & Sirius Symboli Wit SSR (rerun)
+title: Gacha - Symboli Kris S ★★★ // Pas de nouvelle bannière support
 menuTitle: Bannière actuelle
 outline: [2, 3]
 description: Recommandations de pulls sur la/les bannière(s) actuelle(s) de umamusume ★★★ et cartes support SSR
@@ -24,7 +24,7 @@ Et surtout bonne chance 🌟
 
 :::
 
-![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/074_Banners.jpg)
+![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/075_Banners_preview.jpg)
 
 _Pour connaître les heures de début et de fin en France, il faut ajouter +2h._
 
@@ -75,107 +75,9 @@ Bonne chance à tous·tes !
 
 # Nouvelle bannière actuelle
 
-### Bannière Umamusume : Daiichi Ruby ★★★
+### Bannière Umamusume : Symboli Kris S ★★★
 
-![Image de présentation de la bannière Daiichi Ruby](/public/assets/Gacha-reviews/2026/074_Uma-Banner.png)
-
-⏩ **Daiichi Ruby** :
-
-_Daiichi Ruby est une Late Surger pour le Sprint et le Mile. Elle peut aussi courir parfaitement en tant qu’End Closer. Avec de l’inspiration, elle peut courir en Medium et en tant que Pace Chaser (4 étoiles et 1 étoile). Elle possède un gold hybride de vélocité et de debuff et un gold d’accélération pour le Sprint et le Mile. Son unique est un boost de Current Speed de fin de Mid-Race._
- 
-- Elle possède 2 bonus de croissance : 20% en :power: et 10% en :wit:. C’est un puissant combo, qui lui permet de jouer une carte Guts en Flex (Le deck pendant Grand Master est généralement 2 Speed / 2 Wit / Progenitors and Guide Group SSR / Flex).
- 
-- Ses gold skills et skills évolués sont :
- 
-    - **Vying for the Throne**, la gold version de _Creeping Pressure_. C’est un gold skill de vélocité et de debuff de Current Speed de Late Surger. Il s’active aléatoirement dans le Final Corner si l’utilisatrice ne se trouve pas dans le top 40%. Le debuff de Current Speed s’applique sur les 3 umas devant et derrière l’utilisatrice.<br>
-    Le skill est puissant, et aura toujours de l’utilité (sauf dans les CM où les debuffs seront désactivés). En Sprint et Mile, le skill peut créer du carry-over, ce qui rend le skill encore plus fort.
- 
-    - ↪️ _**Ever Graceful**_ est l’une des évolutions de Daiichi Ruby pour **Vying for the Throne**. L’évolution améliore la puissance du boost de vélocité.
- 
-    ::: details Obtention
- 
-    - Il y a 2 conditions possibles : pendant l’évènement à choix « No Weakness Is Permitted », prenez le premier choix et obtenez le bon résultat (le hint Pumped + 10 Energy + 20 Guts). Ou alors, avoir au moins 800 de Power
-    - Posséder au moins 2 skills de Late Surger
-    - Posséder au moins 3 skills de vélocité
- 
-    :::
- 
-    - ↪️ _**My Clan’s Code of Honor**_ est l’autre évolution de Daiichi Ruby pour **Vying for the Throne**. Le skill change complètement et devient un puissant boost de Current Speed. Le skill s’active seulement dans les courses Sprint, toujours aléatoirement dans le Final Corner si Daiichi Ruby n’est pas dans le top 40%. Le boost devient plus puissant si Daiichi Ruby ne rush pas pendant la course.<br>
-    C’est une bonne évolution, qui aura toujours de l’utilité pour Daiichi Ruby. Cela lui permet d’être joué en tant qu’End Closer en Sprint.
- 
-    ::: details Obtention
- 
-    - Ne rater aucun entraînement pendant la run ou activer 3 évènements qui améliore le Mood.
-    - Avoir au moins 800 Wit
- 
-    :::
-
-    :::warning 3ème Skill évolué
-
-    Les umas qui possède un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. _**My Clan's Code of Honor**_ est le 3ème skill évolué de Daiichi Ruby, vous ne pourez l'obtenir que plus tard.
-
-    :::
-
-    - **Lightning Surge**, la gold version de _Leap Forward_. C'est un gold d’accélération pour le Sprint et le Mile, qui s’active en Late-Race si l’utilisatrice est dans le bottom 50% et si elle entreprend de tenter un dépassement.<br>
-    C’est un excellent skill d’accélération, fiable pour les Late Surgers et les End Closers. Comparé à **Encroaching Shadow**, et à supposer que le timing soit parfait ou presque, Lightning Surge sera plus puissant dû à sa durée 2 fois plus longue (plus proche de 2,2 fois).
- 
-    - ↪️ _**Always the Most Brilliant**_ est l’évolution de Daiichi Ruby pour **Lightning Surge**. L’évolution obtient un debuff de Current Speed sur l’uma la plus proche qui la devance.<br>
-    Ce n’est pas incroyable, mais c’est utile pour les skills qui requiert de dépasser une ou plusieurs umas, pour faciliter ce premier dépassement.
- 
-    ::: details Obtention
- 
-    - Gagner au moins 2 courses G1 Sprint ou 2 course G1 Mile
-    - Posséder au moins 2 skills Sprint ou 2 skills Mile
- 
-    :::
- 
-- Daiichi Ruby possède 1 Secret Event :
- 
-    - Elle le débloque si elle gagne Hanshin Juvenviles Fillies, Oka Sho, NHK Mile Cup, Takamatsunomiya Kinen, Victoria Mile, Yasuda Kinen (Senior), Sprinters Stakes (Seniors) et Mile Championship (Senior). Elle obtient en récompense 20 en Speed, Power, Guts, et Wit, mais aussi 15 Skill Points et des hints pour _Sprint Corners_, _Mile Corners_, et _Outer Swell_.<br>
-    L'événement demande de courir 3 courses en plus. L’évènement n’est pas très rentable.
- 
-- Son unique, _**Ever Supreme**_ (le nom est incroyable), est un boost de Current Speed et un faible debuff de Current Speed pour les 4 umas en tête. L’unique s’active en fin de Mid-Race / début de Late-Race, si Daiichi Ruby est entre le bottom 60% et le bottom 90% (≥5 n ≤8 en CM / ≥7 n ≤11 en LoH) et si Daiichi Ruby ne Rush pas.<br>
-L’unique est fort et possède aussi de l’utilité pour son équipe. Bien que le debuff soit faible, il se combine bien avec _**Ever Graceful**_ (**Vying for the Throne**).
-
-#### Pull ou pas ? :
-
-Si elle est votre Oshi, ou que vous voulez une bonne uma Sprint / Mile pour le PvP, oui.
- 
-Daiichi Ruby est forte de base en tant qu’Ace, mais elle est aussi forte en tant que Debufeuse avec ses skills d’Ace. Son combo de bonus est aussi très utile, lui laissant du choix pour son Flex, que ce soit pour accentuer son côté Debuffeuse ou Ace.
- 
-Tous les éléments de son kit se complètent bien et créent des synergies entre eux. _**Ever Graceful**_ peut gâcher un peu son boost de Target Speed, mais _**Always the Most Brilliant**_ est là pour l’aider avec son boost d’accélération., Les 2 avec l’unique _**Ever Supreme**_ aide ses alliés. Elle peut aussi décider de jouer plus en Solo Ace en Sprint avec _**My Clan’s Code of Honor**_ si vous voulez la jouer en End Closer.
- 
-Daiichi Ruby est une uma complète, que ce soit en tant qu’Ace mais aussi coéquipière pour le PvP. C’est une bonne uma à pull.
-
----
-
-### Bannière support : Oguri Cap Wit SSR & Sirius Symboli Wit SSR (rerun)
-
-![Image de présentation de la bannière Oguri Cap Wit SSR & Sirius Symboli Wit SSR (rerun)](/public/assets/Gacha-reviews/2026/074_Card-Banner.png)
-
-⏩**Oguri Cap** :wit: :SSR:
-
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_62-yaeno-muteki-guts-ssr-oguri-cap-wit-ssr)
-
-⏩**Sirious Symboli** :wit: :SSR:
-
-[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_40-symboli-rudolf-stamina-ssr-sirius-symboli-wit-ssr)
-
-#### PULL OU PAS
-
-Non.
-
-Oguri Cap reste une carte intéressante en borrow pour les Pace Chaser en Medium, mais elle n'est pas à pull. Seul les Late Surger peuvent avoir une raison de borrow Sirius Symboli Wit SSR, surtout car elle n'ont pas une bonne carte Wit. Les 2 cartes sont obsolètes.
-
-Ne pullez pas sur cette bannière.
-
----
-
-# Bannières à suivre (14 Décembre 23h)  
-
-![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/075_Banners_early_preview.jpg)
-
-### Bannière Umamusume à suivre : Symboli Kris S ★★★
+![Image de présentation de la bannière Symboli Kris S](/public/assets/Gacha-reviews/2026/075_Uma-Banner.png)
 
 ⏩ **Symboli Kris S** :
 
@@ -226,11 +128,183 @@ Symboli Kris S est une uma basique, qui devient bonne grâce à Claw Forward qui
  
 Le choix de la pull ou pas va aussi dépendre de la composition de team que vous préférez en PvP. Si vous jouez 3 aces, c’est un bon choix. Mais si vous jouez un seul Ace avec 2 debuffeurs ou 2 Ace avec un debuffeur, il serait mieux de la skip. Comme dit plus haut, elle est pour l’instant la deuxième meilleur Late Surger pour le Long, mais pendant Grand Master, une autre uma (Sakura Laurel) sortira pour prendre la première place à Satono Diamond (New Year), ce qui sortira Symboli Kris S de vos équipes.
 
-### Bannière Support à suivre : Aucune
+---
 
+### Bannière support : Pas de nouvelle bannière support
+
+<!-- ![Image de présentation de la bannière Pas de nouvelle bannière support](/public/assets/Gacha-reviews/2026/075_Card-Banner.png) -->
+
+---
+
+# Bannières à suivre (14 Décembre 23h)  
+
+![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/076_Banners_early_preview.jpg)
+
+### Bannière Umamusume à suivre : Mejiro Ardan (Ballroom) & Sakura Chiyono O (Ballroom) ★★★
+
+⏩ **Mejiro Ardan (Ballroom)** :
+
+_Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant que Front Runner et Late Surger (respectivement 1 :star:, 7 :star:, 4 :star: et 7 :star:). Elle possède un gold de recovery universelle et un gold de vélocité pour le Medium. Son unique est un boost de vélocité de Late-Race._
+ 
+- Elle possède 3 bonus de croissance : 8% en :speed:, 8% en :stamina: et 14% en :wit:. C’est un bon combo. Ses decks sont assez flexibles, avec la possibilité d'utiliser qu’une seul carte Wit grâce à son bonus de croissance en Wit élevé. Elle utilisera une carte Power en Flex, vu que son skill de recovery servira pour les Stamina Drain de ses skills.
+ 
+- Ses gold skills et skills évoluées sont :
+ 
+    - **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si l’utilisatrice se faitt doubler par une uma.
+ 
+    - ↪️ _**Elegant Phosphorescence**_ est l’une des évolutions de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie l’activation et donne un boost de vélocité au skill. Le skill s’active aléatoirement en seconde moitié de Mid-Race si elle est une Pace Chaser.<br>
+    Le problème de cette évolution sont les conditions d’obtention qui sont mauvaises.
+ 
+    ::: details Obtention
+ 
+    - Posséder au moins 2 skills de Recovery
+    - Avoir au moins 600 Stamina
+ 
+    :::
+ 
+    - ↪️ _**Mystic Flame**_ est l’autre évolution de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie aussi son activation et donne un boost plus puissant de vélocité, pour une recovery plus faible. Le skill s’active aléatoirement en première moitié de Mid-Race si elle est une Pace Chaser. C’est la meilleure évolution des 2.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : ne rater aucun entraînement pendant toute sa carrière. Ou alors, avoir au moins 800 Wit
+    - Posséder au moins 3 skills de vélocité
+ 
+    :::
+ 
+    ::: warning 3ème skill évolué
+ 
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Mystic Flame_** est le 3ème skill évolué de Mejiro Ardan (Ballroom), vous ne pourez l'obtenir que plus tard.
+ 
+    :::
+ 
+    - **Flash Forward**, la gold version de _Medium Straightaway_. C’est un gold de vélocité pour le Medium qui s’active dans une ligne droite random.<br>
+    C’est un bon skill. Son coût peut cependant être élevé si vous n’avez pas de hints sur Medium Straightaway.
+ 
+    - ↪️ _**Fleeting Afterglow**_ est l’évolution de Mejiro Ardan (Ballroom) pour son gold skill **Flash Forward**. L’évolution modifie ses conditions d’activation, et devient restreint aux Pace Chaser. Le skill s’active alors dans le final straight. <br>
+    Le skill reçoit un gros boost de puissance pour une perte d'HP équivalent à 2 white skill.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : Gagner Tokyo Yushun et Tenno Sho (Autumn). Ou alors, posséder au moins 4 skills pour le Medium
+    - Posséder au moins 2 skills de Pace Chaser
+    - Avoir au moins 800 Speed
+
+    :::
+ 
+- Son unique, _**Danser le Présent**_, est un boost de vélocité et de Current Speed, pour une forte consommation en HP, équivalent à 2 white skills. Il s’active dans la dernière ligne droite si Mejiro Ardan (Ballroom) se trouve entre le top ≥20% et le top ≤40% (≥2 n ≤4 en CM / ≥2 n ≤5 en LoH) et qu’il y a une uma derrière elle à moins de 1L.<br>
+L’unique est puissant.
+
+⏩ **Sakura Chiyono O (Ballroom)** :
+
+_Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi courir parfaitement en Mile. Avec de l’inspiration, elle peut courir en tant que Front Runner (1:star:). Elle possède un gold de vélocité universelle et un gold hybride de vélocité et de recovery pour le Medium. Son unique est un boost d’accélération s’activant exactement à 650m de course restant._
+ 
+- Elle possède 3 bonus de croissance : 8% en :speed:, 14% en :power: et 8% en :wit:. C’est un excellent combo, surtout avec les decks Guts.
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Beeline Burst**, la gold version de _Straightaway Adept_. C’est un gold vélocité de ligne droite qui peut s'activer 2 fois sur les courses Long. C’est un bon skill en Medium et très bon en Long.
+
+    - ↪️ _**Bloom Down the Branch**_ est l’évolution de Sakura Chiyono O (Ballroom) pour **Beeline Burst**. L’évolution améliore la puissance du skill
+
+    ::: details Obtention
+
+    - Posséder au moins 3 skills de vélocité
+    - Avoir au moins 800 Speed
+
+    :::
+ 
+    - **Burning Soul**, la gold version de _Fighting Spirit_. C’est un gold de vélocité et de reovery pour le Medium, s’activant en Mid-Race entre le top 30% et le top 80% (≥3 n ≥7 en CM / ≥4 n ≤10 en LoH) si elle contesté sur un côté.<br>
+    C’est un bon skill pour les Pace Chaser et les Late Surger, bien que moins fiables que les top skills de recovery si vous le prenez pour le heal.
+ 
+    - ↪️ _**I Don’t Wanna Lose !**_ est l’une des évolutions de Sakura Chiyono O (Ballroom) pour **Burning Soul**. L’évolution améliore la puissance de la recovery, équivalent à un gold skill de recovery.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : Gagner deux courses G1 en tant que Pace Chaser. Ou alors, avoir au moins 800 Power
+    - Posséder au moins 4 skills pour le Medium
+ 
+    :::
+ 
+    - _**Now’s the Time to Bloom !**_ est l’autre évolution de Sakura Chiyono O (Ballroom) pour **Burning Soul**. Le skill modifie sa condition d’activation Medium en Mile et transforme son boost hybride en un boost de Current Speed. Cela lui permet d’être plus fiable en Mile.
+ 
+    ::: details Obtention
+ 
+    - Avoir au moins 800 Wit
+    - Posséder au moins 2 skills pour le Mile
+ 
+    :::
+ 
+    ::: warning 3ème skill évolué
+ 
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Now’s the Time to Bloom !_** est le 3ème skill évolué de Sakura Chiyono O, vous pourez l'obtenir que plus tard.
+ 
+    :::
+ 
+- Sakura Chiyono O possède 1 Secret Event :
+ 
+    Si elle gagne sa course obligatoire Asahi Hai Futury Stakes et les deux courses optionnels Tokyo Sports Hai Junior Stakes et Radio Nikkei Sho, elle recevra 15 en Stamina et Speed, 30 Skill Points et des hints pour Shifting Gears et Acceleration.<br>
+    Ce n’est pas intéressant à chercher.
+ 
+- Son unique, _**Watch ! Me ! BLOOM !**_, est un boost d’accélération de durée un peu amélioré. Afin de s’activer, elle aura besoin d’être contesté sur le côté en Mid-Race. L'unique s’active exactement à 650m de course restant, si Sakura Chiyono O (Ballroom) est entre le top 30% et le top 40% (≥3 n ≤4 en CM / ≥4 n ≤5 en LoH).<br>
+L’unique s’active tardivement en Medium et trop tôt en Mile. L’unique est plus intéressant pour le Mile. Cela reste assez mauvais.
+
+#### Pull ou pas ? :
+
+Non, seulement si elles sont vos Oshi.
+ 
+Meiiro Ardan (Ballroom) est meilleure que son alt, bien qu’elle soit plus compliquée avec sa plus forte consommation en HP. Elle est la meilleure des 2 alts de cette bannière.
+ 
+Sakkura Chiyono O (Ballroom) possède un moins bon unique mais des meilleures skills évolués. Elle est meilleure que son alt, mais reste une uma assez faible.
+ 
+Elles ne sont pas à pull.
+
+### Bannière Support à suivre : Nice Nature Power SSR & Mejiro McQueen Stamina SSR
+
+⏩ **Nice Nature Power SSR** :
+
+_Nice Nature Power SSR est une carte Généraliste._
+ 
+- La carte possède une croissance équilibrée. A 1LB, elle débloque Stamina Bonus puis Mood Effect à 3LB.
+ 
+- Son Unique Effect lui donne 3 Power Bonus quand sa jauge est pleine.
+ 
+- Elle possède un Friendship Bonus, Special Priority et Mood Effect correct. Elle possède aussi Skill Point Bonus, Stamina Bonus et 3 Power Bonus. Cela fait que ses rainbows sont plutôt bons et un cross-training moyen.<br>
+En statstick, elle est d’une puissance similaire à El Condor Pasa Power SSR en cross-training et en étant meilleure qu’elle en rainbows. La seule carte Power qui est meilleure en statstick est Narita Brian Powwer SSR. Mais la force principale de Nice Nature Power SSR est sa liste de skills.
+ 
+- Elle possède une liste de 8 hints❗, principalement généraliste et surtout très puissants (_Uma Stan_ / _Slipstream_ / _Straightaway Adept_ / _Corner Adpet_). Elle possède aussi des très bons Hints Levels et Hint Frequency. Ses hints seront puissants et utiles.
+ 
+- Son gold skill est **Perfect Spot !**, la gold version de _Slipstream_. C’est un gold skill de vélocité qui peut s’activer après 10s de course et qu’une uma a été devant elle pendant 3s. Le skill peut se réactiver s’il s’active suffisamment tôt ou que le course est suffisamment longue.<br>
+C’est un excellent skill pour toutes les stratégies sauf les Runaways (tant qu’elles ne peuvent pas survivre contre d’autres Runaways).
+ 
+- Ses 2 autres Chain Events (si vous prenez le second choix au premier) nous permettent de recevoir _Tail Held High_ et _Nimble Navigator_, encore des hints excellents. Elle possède aussi un évènement qui donne _Ramp Up_, comme toutes les cartes Nice Nature.
+
+⏩ **Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze]** :
+
+_Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est une carte Spécialiste pour le Long._
+ 
+- La carte est backloaded. Elle débloque à 1LB Skill Point Bonus puis Guts Bonus à 3LB et un second à MLB. La carte est backloaded vu que son Friendship Bonus et Special Priority augmente fortement entre 0LB et MLB.
+ 
+- Son Unique Effect lui donne 3 Stamina Bonus quand sa jauge est pleine.
+ 
+- Elle possède un bon Friendship Bonus et Special Priority, et une bonne quantité de Stat Bonus (Skill Point Bonus, 3 Stamina Bonus et 2 Guts Bonus).<br>
+Ses rainbows sont meilleures que Super Creek Stamina SSR, mais son cross-training est bien moins bon.
+ 
+- Elle propose une liste de 9 hints, avec les intéressants _Feature Act_, _Long Straightaways_ et _Corners_. Elle possède Hint Level et Hint Frequency, mais ils sont très faibles. Ses hints sont médiocres.
+ 
+- Son gold skill est **Light-Footed as a Hare**, la gold version de _Undistracted_. C’est un gold skill de recovery pour le Long, qui possède aussi un boost de vélocité. Le skill s’active aléatoirement en Mid-Race.
+ 
+- Son second Chain Event donne _My True Strength_, le skill d’accélération pour les Pace Chaser en Long si vous avis pris le premier choix au premier Chain Event.
 
 #### PULL OU PAS
 
+Non, elles sont cependant d’excellent borrow.
+ 
+Nice Nature Power SSR est bonne en tant que Flex Power pour toutes les courses et stratégies sauf en Sprint et Mile, où la backline préfère Daiichi Ruby Power SSR.
+Et elle est aussi excellente pour le mode Auto. Elle + Progenitors and Guides + Light Hello donne une liste de hints généralistes quasiment parfaites et sont la base des decks parents.
+ 
+Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est moins importante que Nice Nature Power SSR. Elle est la meilleure carte Stamina pour le Long, peu importe la stratégie. Ce n’est pas une carte à pull, seulement à borrow, car en dehors de son gold skill, elle possède une faible utilité.
+ 
+Nice Nature Power SSR peut-être une carte intéressante à avoir, mais on sort d’une grosse bannière support et on approche d’une grosse bannière pour les Front Runner. C’est une carte sympa en spook ou à prendre avec un ticket SSR, vu qu’elle aura de l’utilité pour les parents dès LB0.
 
 ### Vous pouvez consulter les archives des précédentes bannières
 
