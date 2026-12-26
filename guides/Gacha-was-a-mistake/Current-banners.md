@@ -1,5 +1,5 @@
 ---
-title: Gacha - Symboli Kris S ★★★ // Aucune
+title: Gacha - Symboli Kris S ★★★ // Pas de nouvelle bannière support
 menuTitle: Bannière actuelle
 outline: [2, 3]
 description: Recommandations de pulls sur la/les bannière(s) actuelle(s) de umamusume ★★★ et cartes support SSR
@@ -130,17 +130,9 @@ Le choix de la pull ou pas va aussi dépendre de la composition de team que vous
 
 ---
 
-### Bannière support : Aucune
+### Bannière support : Pas de nouvelle bannière support
 
-<!-- ![Image de présentation de la bannière Aucune](/public/assets/Gacha-reviews/2026/075_Card-Banner.png) -->
-
-⏩**Oguri Cap** :wit: :SSR:
-
-
-
-#### PULL OU PAS
-
-
+<!-- ![Image de présentation de la bannière Pas de nouvelle bannière support](/public/assets/Gacha-reviews/2026/075_Card-Banner.png) -->
 
 ---
 
@@ -152,13 +144,13 @@ Le choix de la pull ou pas va aussi dépendre de la composition de team que vous
 
 ⏩ **Mejiro Ardan (Ballroom)** :
 
-_Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant que Front Runner et Late Surger (respectivement 1 :star:, 7 :star:, 4 :star: et 7 :star:). Elle possède un gold de recovery universelle et un gold de vélocité pour le Medium. Son unique est un boost de vélocité et de Current Speed de Late-Race._
+_Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant que Front Runner et Late Surger (respectivement 1 :star:, 7 :star:, 4 :star: et 7 :star:). Elle possède un gold de recovery universelle et un gold de vélocité pour le Medium. Son unique est un boost de vélocité de Late-Race._
  
-- Elle possède 3 bonus de croissance : 8% en :speed:, 8% en :stamina: et 14% en :wit:. C’est un bon combo. Ses decks sont assez flexibles, avec la possibilité d'utiliser qu’une seul carte Wit grâce à son bonus de croissance en Wit élever. Elle utilisera une carte Power en Flex, vu que son skill de recovery servira pour les Stamina Drain de ses skills.
+- Elle possède 3 bonus de croissance : 8% en :speed:, 8% en :stamina: et 14% en :wit:. C’est un bon combo. Ses decks sont assez flexibles, avec la possibilité d'utiliser qu’une seul carte Wit grâce à son bonus de croissance en Wit élevé. Elle utilisera une carte Power en Flex, vu que son skill de recovery servira pour les Stamina Drain de ses skills.
  
 - Ses gold skills et skills évoluées sont :
  
-    - **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si l’utilisatrice double une uma.
+    - **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si l’utilisatrice se faitt doubler par une uma.
  
     - ↪️ _**Elegant Phosphorescence**_ est l’une des évolutions de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie l’activation et donne un boost de vélocité au skill. Le skill s’active aléatoirement en seconde moitié de Mid-Race si elle est une Pace Chaser.<br>
     Le problème de cette évolution sont les conditions d’obtention qui sont mauvaises.
@@ -174,22 +166,22 @@ _Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspira
  
     ::: details Obtention
  
-    - Il y a 2 conditions possibles : Raté aucun entraînement pendant sa carrière. Ou alors, avoir au moins 800 Wit
+    - Il y a 2 conditions possibles : ne rater aucun entraînement pendant toute sa carrière. Ou alors, avoir au moins 800 Wit
     - Posséder au moins 3 skills de vélocité
  
     :::
  
     ::: warning 3ème skill évolué
  
-    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Mystic Flame_** est le 3ème skill évolué de Mejiro Ardan (Ballroom), vous pourez l'obtenir que plus tard.
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Mystic Flame_** est le 3ème skill évolué de Mejiro Ardan (Ballroom), vous ne pourez l'obtenir que plus tard.
  
     :::
  
     - **Flash Forward**, la gold version de _Medium Straightaway_. C’est un gold de vélocité pour le Medium qui s’active dans une ligne droite random.<br>
     C’est un bon skill. Son coût peut cependant être élevé si vous n’avez pas de hints sur Medium Straightaway.
  
-    - ↪️ _**Fleeting Afterglow**_ est l’évolution de Mejiro Ardan (Ballroom) pour son gold skill **Flash Forward**. L’évolution modifie ses conditions d’activation. Le skill s’active si elle est une Pace Chaser dans la dernière ligne droite des courses Medium.<br>
-    Le skill reçoit un gros boost de puissance pour un Stamina Drain équivalent à 2 white skill.
+    - ↪️ _**Fleeting Afterglow**_ est l’évolution de Mejiro Ardan (Ballroom) pour son gold skill **Flash Forward**. L’évolution modifie ses conditions d’activation, et devient restreint aux Pace Chaser. Le skill s’active alors dans le final straight. <br>
+    Le skill reçoit un gros boost de puissance pour une perte d'HP équivalent à 2 white skill.
  
     ::: details Obtention
  
@@ -199,7 +191,7 @@ _Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspira
 
     :::
  
-- Son unique, _**Danser le Présent**_, est un boost de vélocité et de Current Speed, pour une forte consommation en HP. Il s’active dans la dernière ligne droite si Mejiro Ardan (Ballroom) se trouve entre le top ≥20% et le top ≤40% (≥2 n ≤4 en CM / ≥2 n ≤5 en LoH) et qu’il y a une uma derrière elle à moins de 1L.<br>
+- Son unique, _**Danser le Présent**_, est un boost de vélocité et de Current Speed, pour une forte consommation en HP, équivalent à 2 white skills. Il s’active dans la dernière ligne droite si Mejiro Ardan (Ballroom) se trouve entre le top ≥20% et le top ≤40% (≥2 n ≤4 en CM / ≥2 n ≤5 en LoH) et qu’il y a une uma derrière elle à moins de 1L.<br>
 L’unique est puissant.
 
 ⏩ **Sakura Chiyono O (Ballroom)** :
