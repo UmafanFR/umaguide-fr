@@ -202,7 +202,7 @@ _Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi
  
 - Ses gold skills et skills évolués sont :
  
-    - **Beeline Burst**, la gold version de _Straightaway Adept_. C’est un gold vélocité de ligne droite qui peut s'activer 2 fois sur les courses Long. C’est un bon skill en Medium et très bon en Long.
+    - **Beeline Burst**, la gold version de _Straightaway Adept_. C’est un gold vélocité de ligne droite qui peut parfois s'activer 2 fois sur les courses Long. C’est un bon skill en Medium et très bon en Long.
 
     - ↪️ _**Bloom Down the Branch**_ est l’évolution de Sakura Chiyono O (Ballroom) pour **Beeline Burst**. L’évolution améliore la puissance du skill
 
@@ -225,7 +225,7 @@ _Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi
  
     :::
  
-    - _**Now’s the Time to Bloom !**_ est l’autre évolution de Sakura Chiyono O (Ballroom) pour **Burning Soul**. Le skill modifie sa condition d’activation Medium en Mile et transforme son boost hybride en un boost de Current Speed. Cela lui permet d’être plus fiable en Mile.
+    - ↪️_**Now’s the Time to Bloom !**_ est l’autre évolution de Sakura Chiyono O (Ballroom) pour **Burning Soul**. Le skill devient restreint en distance Mile, et devient un boost de Current Speed, mais le reste des condition d'activation ne changent pas. Cela lui permet d’être plus fiable en Mile.
  
     ::: details Obtention
  
@@ -236,7 +236,7 @@ _Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi
  
     ::: warning 3ème skill évolué
  
-    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Now’s the Time to Bloom !_** est le 3ème skill évolué de Sakura Chiyono O, vous pourez l'obtenir que plus tard.
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Now’s the Time to Bloom !_** est le 3ème skill évolué de Sakura Chiyono O, vous ne pourez l'obtenir que plus tard.
  
     :::
  
@@ -246,15 +246,15 @@ _Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi
     Ce n’est pas intéressant à chercher.
  
 - Son unique, _**Watch ! Me ! BLOOM !**_, est un boost d’accélération de durée un peu amélioré. Afin de s’activer, elle aura besoin d’être contesté sur le côté en Mid-Race. L'unique s’active exactement à 650m de course restant, si Sakura Chiyono O (Ballroom) est entre le top 30% et le top 40% (≥3 n ≤4 en CM / ≥4 n ≤5 en LoH).<br>
-L’unique s’active tardivement en Medium et trop tôt en Mile. L’unique est plus intéressant pour le Mile. Cela reste assez mauvais.
+L’unique s’active tardivement en Medium et trop tôt en Mile. L’unique est plus intéressant pour les courses compris entre 1800m et 2000m, où il trouvera un peu de valeur.
 
 #### Pull ou pas ? :
 
 Non, seulement si elles sont vos Oshi.
  
-Meiiro Ardan (Ballroom) est meilleure que son alt, bien qu’elle soit plus compliquée avec sa plus forte consommation en HP. Elle est la meilleure des 2 alts de cette bannière.
+Mejiro Ardan (Ballroom) est meilleure que son alt, bien qu’elle soit plus compliquée avec sa plus forte consommation en HP. Elle est la meilleure des 2 alts de cette bannière.
  
-Sakkura Chiyono O (Ballroom) possède un moins bon unique mais des meilleures skills évolués. Elle est meilleure que son alt, mais reste une uma assez faible.
+Sakura Chiyono O (Ballroom) possède un moins bon unique mais des meilleures skills évolués. Elle est meilleure que son alt, mais reste une uma assez faible.
  
 Elles ne sont pas à pull.
 
@@ -269,16 +269,22 @@ _Nice Nature Power SSR est une carte Généraliste._
 - Son Unique Effect lui donne 3 Power Bonus quand sa jauge est pleine.
  
 - Elle possède un Friendship Bonus, Special Priority et Mood Effect correct. Elle possède aussi Skill Point Bonus, Stamina Bonus et 3 Power Bonus. Cela fait que ses rainbows sont plutôt bons et un cross-training moyen.<br>
-En statstick, elle est d’une puissance similaire à El Condor Pasa Power SSR en cross-training et en étant meilleure qu’elle en rainbows. La seule carte Power qui est meilleure en statstick est Narita Brian Powwer SSR. Mais la force principale de Nice Nature Power SSR est sa liste de skills.
+En statstick, elle est d’une puissance similaire à El Condor Pasa Power SSR en cross-training , et meilleure qu’elle en rainbows. La seule carte Power qui est meilleure en statstick est Narita Brian Powwer SSR. Mais la force principale de Nice Nature Power SSR est sa liste de skills
  
 - Elle possède une liste de 8 hints❗, principalement généraliste et surtout très puissants (_Uma Stan_ / _Slipstream_ / _Straightaway Adept_ / _Corner Adpet_). Elle possède aussi des très bons Hints Levels et Hint Frequency. Ses hints seront puissants et utiles.
  
-- Son gold skill est **Perfect Spot !**, la gold version de _Slipstream_. C’est un gold skill de vélocité qui peut s’activer après 10s de course et qu’une uma a été devant elle pendant 3s. Le skill peut se réactiver s’il s’active suffisamment tôt ou que le course est suffisamment longue.<br>
+- Son gold skill est **Perfect Spot !**, la gold version de _Slipstream_. C’est un gold skill de vélocité qui peut s’activer après 10s de course et si une uma a été devant elle pendant 3s. Le skill peut se réactiver s’il s’active suffisamment tôt et si la course est suffisamment longue.<br>
 C’est un excellent skill pour toutes les stratégies sauf les Runaways (tant qu’elles ne peuvent pas survivre contre d’autres Runaways).
  
 - Ses 2 autres Chain Events (si vous prenez le second choix au premier) nous permettent de recevoir _Tail Held High_ et _Nimble Navigator_, encore des hints excellents. Elle possède aussi un évènement qui donne _Ramp Up_, comme toutes les cartes Nice Nature.
 
 ⏩ **Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze]** :
+
+::: tip Pourquoi les mots entre crochets
+
+C'est le nom de la carte, et toutes les cartes en possède un. Cela permet aussi de différencier entre 2 cartes d'un même personnage qui sont dans le même type. Ici, on possède déjà une carte Mejiro McQueen Stamina SSR dans le jeu. Afin de parler de la carte de la bannière, je vais soit leur donner un surnom, comme je l'ai fais avec Cafe Barista, soit ajouter le nom de la carte, comme je le fais ici.
+
+:::
 
 _Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est une carte Spécialiste pour le Long._
  
@@ -287,7 +293,7 @@ _Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est une carte
 - Son Unique Effect lui donne 3 Stamina Bonus quand sa jauge est pleine.
  
 - Elle possède un bon Friendship Bonus et Special Priority, et une bonne quantité de Stat Bonus (Skill Point Bonus, 3 Stamina Bonus et 2 Guts Bonus).<br>
-Ses rainbows sont meilleures que Super Creek Stamina SSR, mais son cross-training est bien moins bon.
+Ses rainbows sont meilleures que Super Creek Stamina SSR, mais son cross-training est inexistant en dehors de ses stats bonus.
  
 - Elle propose une liste de 9 hints, avec les intéressants _Feature Act_, _Long Straightaways_ et _Corners_. Elle possède Hint Level et Hint Frequency, mais ils sont très faibles. Ses hints sont médiocres.
  
