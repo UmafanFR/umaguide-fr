@@ -280,13 +280,7 @@ C’est un excellent skill pour toutes les stratégies sauf les Runaways (tant q
 
 ⏩ **Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze]** :
 
-::: tip Pourquoi les mots entre crochets
-
-C'est le nom de la carte, et toutes les cartes en possède un. Cela permet aussi de différencier entre 2 cartes d'un même personnage qui sont dans le même type. Ici, on possède déjà une carte Mejiro McQueen Stamina SSR dans le jeu. Afin de parler de la carte de la bannière, je vais soit leur donner un surnom, comme je l'ai fais avec Cafe Barista, soit ajouter le nom de la carte, comme je le fais ici.
-
-:::
-
-_Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est une carte Spécialiste pour le Long._
+_Mejiro McQueen Stamina SSR est une carte Spécialiste pour le Long. C'est la version gacha._
  
 - La carte est backloaded. Elle débloque à 1LB Skill Point Bonus puis Guts Bonus à 3LB et un second à MLB. La carte est backloaded vu que son Friendship Bonus et Special Priority augmente fortement entre 0LB et MLB.
  
@@ -308,7 +302,7 @@ Non, elles sont cependant d’excellent borrow.
 Nice Nature Power SSR est bonne en tant que Flex Power pour toutes les courses et stratégies sauf en Sprint et Mile, où la backline préfère Daiichi Ruby Power SSR.
 Et elle est aussi excellente pour le mode Auto. Elle + Progenitors and Guides + Light Hello donne une liste de hints généralistes quasiment parfaites et sont la base des decks parents.
  
-Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze] est moins importante que Nice Nature Power SSR. Elle est la meilleure carte Stamina pour le Long, peu importe la stratégie. Ce n’est pas une carte à pull, seulement à borrow, car en dehors de son gold skill, elle possède une faible utilité.
+Mejiro McQueen Stamina SSR est moins importante que Nice Nature Power SSR. Elle est la meilleure carte Stamina pour le Long, peu importe la stratégie. Ce n’est pas une carte à pull, seulement à borrow, car en dehors de son gold skill, elle possède une faible utilité.
  
 Nice Nature Power SSR peut-être une carte intéressante à avoir, mais on sort d’une grosse bannière support et on approche d’une grosse bannière pour les Front Runner. C’est une carte sympa en spook ou à prendre avec un ticket SSR, vu qu’elle aura de l’utilité pour les parents dès LB0.
 
