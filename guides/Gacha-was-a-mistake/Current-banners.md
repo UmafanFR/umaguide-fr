@@ -1,5 +1,5 @@
 ---
-title: Gacha - Symboli Kris S ★★★ // Pas de nouvelle bannière support
+title: Gacha - Sakura Laurel ★★★ // Eishin Flash Speed SSR & Air Groove Wit SSR (rerun)
 menuTitle: Bannière actuelle
 outline: [2, 3]
 description: Recommandations de pulls sur la/les bannière(s) actuelle(s) de umamusume ★★★ et cartes support SSR
@@ -24,7 +24,7 @@ Et surtout bonne chance 🌟
 
 :::
 
-![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2026/075_Banners_preview.jpg)
+![Image de présentation de la nouvelle bannière](/public/assets/Gacha-reviews/2027/077_Banners_early_preview.jpg)
 
 _Pour connaître les heures de début et de fin en France, il faut ajouter +2h._
 
@@ -75,236 +75,189 @@ Bonne chance à tous·tes !
 
 # Nouvelle bannière actuelle
 
-### Bannière Umamusume : Symboli Kris S ★★★
+### Bannière Umamusume : Sakura Laurel ★★★
 
-![Image de présentation de la bannière Symboli Kris S](/public/assets/Gacha-reviews/2026/075_Uma-Banner.png)
+![Image de présentation de la bannière Symboli Kris S](/public/assets/Gacha-reviews/2027/077_Uma-Banner.png)
 
-⏩ **Symboli Kris S** :
+⏩ **Sakura Laurel** :
 
-_Symboli Kris S est une Late Surger pour le Long. Elle court parfaitement en Medium et en tant que Pace Chaser. Elle possède un gold d’accélération de Late Surger pour le Long et un gold de vélocité pour le Long. Son unique est un boost de vélocité de Mid-Race._
+_Sakura Laurel est une Late Surger pour le Long. Elle peut aussi courir parfaitement en Medium. Avec de l’inspiration, elle peut courir en Mile, mais aussi en tant que Pace Chaser et End Closer (respectivement 4 :star:, 1 :star: et 1 :star:). Elle possède un gold de vélocité de Late Surger et un gold de Current Speed de Late Surger pour le Long. Son unique est un boost de vélocité, avec une grosse recovery pour les courses Long._
  
-- Elle possède 2 bonus de croissance : 15% en :stamina: et 15% en :power:. C’est un bon combo pour une uma Long. Son deck pendant Grand Masters sera principalement 2 Speed / Super Creek / 2 Wit / Progenitors and Guides. Elle ne possède pas de gold de recovery et possède un skill qui lui consomme pas mal d’HP, utiliser Super Creek est presque une obligation pour le Long.
+- Elle possède 2 bonus de croissance : 20% en :stamina: et 10% en :power:. C’est un combo classique en Long, qui sera intéressant pour elle un peu plus tard dans le futur, vers la fin de Grand Master. Ses decks vont dépendre de la carte qui lui donnera Claw Forward, le skill d’accélération des Late Surger pour le Long.
  
 - Ses gold skills et skills évolués sont :
  
-    - **Claw Forward**, la gold version de _Scramble_. C’est un skill d’accélération de Late Surger pour le Long. Il s’active si l’uma rentre en Last Spurt Mode et qu’elle se trouve dans le bottom 60%. Si les conditions sont remplis, il s'active instantanément en Late-Race. Le skill consomme de la stamina (plus qu’un white skill de recovery).<br>
-    C’est un skill obligatoire si vous voulez jouer des Late Surgers en Long. Sans ce skill, les Late Surgers resteront plus faibles que les autres stratégies.
+    - **Keep Going !**, la gold version de _Full Throttle_. C’est un gold de vélocité de Late Surger qui s’active aléatoirement en Mid-Race pour un coût d’HPs équivalent à 2 white debuff.<br>
+    Le skill a une bonne puissance et la perte de Stamina n’est pas un gros problème. C’est un bon skill.
  
-    - ↪️ _**Simple and Sturdy**_ est l’évolution de Symboli Kris S pour son gold skill **Claw Forward**. Sur l’hippodrome de Nakayama, principalement pour l'Arima Kinen, le debuff Stamina du skill devient un recovery. C’est une mauvaise évolution, l’évolution s’active sur seulement 3 courses pour 15 courses Long possible (12 si on enlève le Dirt).
+    - ↪️_**Open All the Buds**_ est l’évolution de Sakura Laurel pour **Keep Going !** Le skill perd le Stamina Drain. C'est sympa mais si fort que ça, le Stamina Drain n’était pas si dérangeant.
  
     ::: details Obtention
  
-    - Gagner Tenno Sho Autumn (Classic et Senior) et Arima Kinen (Classic et Senior) ou avoir au moins 800 Power.
+    - Il y a 2 conditions possibles : Gagner le Tenno Sho (Spring). Ou alors, avoir au moins 600 Stamina
     - Posséder au moins 2 skills de Late Surger.
  
     :::
  
-    - **Sure Shot**, la gold version de _Locked On_. C’est un gold de vélocité pour le Long, s’activant aléatoirement en seconde moitié de Mid-Race si l’utilisatrice n’est pas dans le top 40%.<br>
-    C’est un skill de vélocité basique, qui a une possibilité de créer du carry-over.
+    - **In One Fell Swoop**, la gold version de _Hurry Up !_ C’est un gold de Current Speed de Late Surger pour le Long, s’activant aléatoirement en première moitié de Late-Race, si l’utilisatrice possède suffisamment d’HP pour finir la course à pleine vitesse.wbr
+    C’est un bon skill, qui sert de pseudo-accélération, et est un nouveau skill.
  
-    - ↪️ _**Imposing Innovation**_ est l’évolution de Symboli Kris S pour son gold skill **Sure Shot**. L’évolution obtient de la recovery de la même puissance qu'un white skill.
+    - ↪️_**Blossom for Us !**_ est l’évolution de Sakura Laurel pour **In One Fell Swoop**. L’évolution améliore la puissance du boost.
  
     ::: details Obtention
  
-    - Il y a 2 conditions possible. Pendant l’évènement à choix « Charge ! Shopping Street Sale », prenez le second choix et obtenez le bon résultat (Long Straightaway + 20 Stamina). Ou alors, avoir au moins 600 Stamina
-    - Posséder au moins 2 skills pour le Long ou 2 skills pour le Medium
-    - Posséder au moins 2 skills de recovery
+    - Il y a 2 conditions possibles : Déclencher l’évènement « That Body Holds Years of Effort ». Ou alors, posséder au moins 3 skills de vélocité
+    - Avoir au moins 800 Speed
+    - Posséder au moins 2 skills pour le Long
  
     :::
  
-- Symboli Kris S possède 1 Secret Event :
+- Sakura Laurel possède 2 Secret Events :
  
-    Elle le débloque si elle gagne au moins 7 courses G1, avec en récompense 10 de Stamina et Power, et un hint pour Corner Adept. Si elle en gagne au moins 9, les récompenses s'améliorent en passant à 15 de Stamina et Power et l’ajout d’un hint pour Nimble Navigator.<br>
-    Elle possède de base 7 G1 dans sa carrière, il faudrait faire 2 G1 en plus. Son Secret Event est surtout bon pour les hints. Il n’est pas nécessaire d’aller chercher Nimble Navigator, surtout si vous pouvez l’avoir en inspiration ou par hints de support.
+    - Elle débloque le premier si elle gagne le Triple Crown (Satsuki Sho / Tokyo Yushun / Kikuka Sho). Elle reçoit en récompense 15 en Stamina et Guts, et un hint pour _Pedal to the Metal_ et _Break the Mold_.<br>
+    C’est un évènement rentable, car les premiers objectifs de Sakura Laurel sont un objectif fan et deux objectifs de faire au moins top 3 dans une course minimum G3.<br>
+    Les 2 skills sont très bon et rendent ce Secret Event intéressant à faire. En plus, si elle gagne ces 3 courses, elle obtient des hints liés à ses victoires. Satsuki Sho donne _Late Surger Corners_, Tokyo Yushun donne _Slick Surge_ et Kikuka Sho donne _Inside Scoop_.
  
-- Son unique, _**Mission : Triumph**_, est un boost de vélocité, qui a une variation avec une durée améliorée. L’unique s’active après 40% de course parcouru si Symboli Kris S n’est pas dans un corner et qu’elle se trouve entre le top 40% et le bottom 20% (≥4 n ≤7 en CM / ≥5 n ≤10 en LoH). La version améliorée s’active si, avec toutes les autres conditions, elle se trouve dans une descente.<br>
-L’unique est plutôt basique, bien qu’il reste très sympa pour son activation en Mid-Race.
+    - Elle débloque le deuxième si elle gagne le Spring Triple Crown (Osaka Hai / Tenno Sho (Spring) / Takarazuka Kinen (Senior)) et l’Autumn Triple Crow (Tenno Sho (Autumn) / Japan Cup (Senior) / Arima Kinen (Senior)). Elle reçoit en récompense 30 en Stamina et Power, et un hint pour _Be Still_ et _Scramble_.
+    Cela veut dire faire 2 courses supplémentaires avec l’Osaka Hai et le Takarazuka Kinen (Senior).<br>
+    Il n’est pas intéressant. On va préférez chercher le gold de _Scramble_, **Claw Forward**, avec une carte dans son deck.
+ 
+- Sakura Laurel possède un malus de carrière, qu’elle obtient après son Make Debut et qui se soigne en Late November de l’année Classic. Ce malus est _Bud Longing for Spring_, qui lui donne une possibilité de perdre 5 d’énergie après une course optionnelle. Ce n’est pas un gros malus, vous ne l’aurez généralement que pour 4 courses.
+ 
+- Son unique, **_World in Bloom_**, est un boost de vélocité de puissance réduite. Il s’active à la moitié de la course, si elle est entre le top 30% et le top 80% (≥3 n ≤7 en CM / ≥4 n ≤10 en LoH). Dans les courses Long, le boost de vélocité dure un peu plus longtemps et l’unique gagne aussi une grosse recovery, équivalent à un peu plus qu’un gold et un white de recovery.<br>
+C’est un excellent unique et est l’une des majeures raisons de sa puissance. Cela lui permet de ne pas avoir besoin de prendre une carte Stamina pour un gold de recovery.  Il peut être utilisé en unique  à hériter pour la recovery.<br>
+Dans le futur, il sera possible de la jouer avec une carte Power à la place de Symboli Kris S Stamina SSR, que l’on prend pour obtenir le gold skill Claw Forward, quand Manhattan Cafe Wit SSR sortira.
 
 #### Pull ou pas ? :
 
-Seulement si elle est votre Oshi ou que vous êtes un spécialiste Late Surger.
+Si elle est votre Oshi, vous jouez la META ou que vous êtes un spécialiste Late Surger, Sakura Laurel est une excellente uma pour vous.
  
-Symboli Kris S est une uma basique, qui devient bonne grâce à Claw Forward qui est dans son kit. Elle n’est pas aussi forte que Satono Diamond (New Year) mais elle devient la 2ème meilleure Late Surger en Long.
+Elle a un excellent kit, dont de très puissants gold skills et un excellent unique. Une pléthore de white skills qui lui seront utiles. Mais aussi une facilité pour la Stamina nécessaire avec son 20% en Stamina, la recovery de son unique et l’absence de Stamina Drain sur _**Open All the Buds**_, en plus du fait qu’elle soit une Late Surger, la stratégie qui requiert de base le moins d’HP.
+
+Elle ne possède qu’un seul défaut, qui est diminué avec son non-besoin pour une carte Stamina ou de la recovery. Son défaut est que ses decks seront restreint, avec le besoin d’obtenir **Claw Forward** avec une carte.<br>
+Le principal problème est que pull une carte juste pour Claw Forward est beaucoup trop coûteux, surtout qu’il faudra toujours pull la prochaine si vous commencez. Cela fait que son borrow slot sera toujours pris par la carte avec Claw Forward, et diminue la flexibilité de ses decks.<br>
+Si elle n’était pas aussi forte, cela serait un plus gros défaut, mais Sakura Laurel garde de la flexibilité que les autres Late Surger qui ne sont pas spécialiste en Long ne possède eux-même pas.
  
-Le choix de la pull ou pas va aussi dépendre de la composition de team que vous préférez en PvP. Si vous jouez 3 aces, c’est un bon choix. Mais si vous jouez un seul Ace avec 2 debuffeurs ou 2 Ace avec un debuffeur, il serait mieux de la skip. Comme dit plus haut, elle est pour l’instant la deuxième meilleur Late Surger pour le Long, mais pendant Grand Master, une autre uma (Sakura Laurel) sortira pour prendre la première place à Satono Diamond (New Year), ce qui sortira Symboli Kris S de vos équipes.
+Sakura Laurel est la meilleure Late Surger pour le Long, et l’un des monstres de cettte distance.
+
 
 ---
 
-### Bannière support : Pas de nouvelle bannière support
+### Bannière support : Eishin Flash Speed SSR & Air Groove Wit SSR (rerun)
 
-<!-- ![Image de présentation de la bannière Pas de nouvelle bannière support](/public/assets/Gacha-reviews/2026/075_Card-Banner.png) -->
+![Image de présentation de la bannière Pas de nouvelle bannière support](/public/assets/Gacha-reviews/2027/077_Card-Banner.png)
 
----
+⏩ **Eishin Flash Speed SSR** :
 
-# Bannières à suivre (14 Décembre 23h)  
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_64-eishin-flash-speed-ssr-narita-top-road-power-sr)
 
-![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2026/076_Banners_early_preview.jpg)
+⏩ **Air Groove Wit SSR** :
 
-### Bannière Umamusume à suivre : Mejiro Ardan (Ballroom) & Sakura Chiyono O (Ballroom) ★★★
-
-⏩ **Mejiro Ardan (Ballroom)** :
-
-_Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant que Front Runner et Late Surger (respectivement 1 :star:, 7 :star:, 4 :star: et 7 :star:). Elle possède un gold de recovery universelle et un gold de vélocité pour le Medium. Son unique est un boost de vélocité de Late-Race._
- 
-- Elle possède 3 bonus de croissance : 8% en :speed:, 8% en :stamina: et 14% en :wit:. C’est un bon combo. Ses decks sont assez flexibles, avec la possibilité d'utiliser qu’une seul carte Wit grâce à son bonus de croissance en Wit élevé. Elle utilisera une carte Power en Flex, vu que son skill de recovery servira pour les Stamina Drain de ses skills.
- 
-- Ses gold skills et skills évoluées sont :
- 
-    - **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si l’utilisatrice se faitt doubler par une uma.
- 
-    - ↪️ _**Elegant Phosphorescence**_ est l’une des évolutions de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie l’activation et donne un boost de vélocité au skill. Le skill s’active aléatoirement en seconde moitié de Mid-Race si elle est une Pace Chaser.<br>
-    Le problème de cette évolution sont les conditions d’obtention qui sont mauvaises.
- 
-    ::: details Obtention
- 
-    - Posséder au moins 2 skills de Recovery
-    - Avoir au moins 600 Stamina
- 
-    :::
- 
-    - ↪️ _**Mystic Flame**_ est l’autre évolution de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie aussi son activation et donne un boost plus puissant de vélocité, pour une recovery plus faible. Le skill s’active aléatoirement en première moitié de Mid-Race si elle est une Pace Chaser. C’est la meilleure évolution des 2.
- 
-    ::: details Obtention
- 
-    - Il y a 2 conditions possibles : ne rater aucun entraînement pendant toute sa carrière. Ou alors, avoir au moins 800 Wit
-    - Posséder au moins 3 skills de vélocité
- 
-    :::
- 
-    ::: warning 3ème skill évolué
- 
-    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Mystic Flame_** est le 3ème skill évolué de Mejiro Ardan (Ballroom), vous ne pourez l'obtenir que plus tard.
- 
-    :::
- 
-    - **Flash Forward**, la gold version de _Medium Straightaway_. C’est un gold de vélocité pour le Medium qui s’active dans une ligne droite random.<br>
-    C’est un bon skill. Son coût peut cependant être élevé si vous n’avez pas de hints sur Medium Straightaway.
- 
-    - ↪️ _**Fleeting Afterglow**_ est l’évolution de Mejiro Ardan (Ballroom) pour son gold skill **Flash Forward**. L’évolution modifie ses conditions d’activation, et devient restreint aux Pace Chaser. Le skill s’active alors dans le final straight. <br>
-    Le skill reçoit un gros boost de puissance pour une perte d'HP équivalent à 2 white skill.
- 
-    ::: details Obtention
- 
-    - Il y a 2 conditions possibles : Gagner Tokyo Yushun et Tenno Sho (Autumn). Ou alors, posséder au moins 4 skills pour le Medium
-    - Posséder au moins 2 skills de Pace Chaser
-    - Avoir au moins 800 Speed
-
-    :::
- 
-- Son unique, _**Danser le Présent**_, est un boost de vélocité et de Current Speed, pour une forte consommation en HP, équivalent à 2 white skills. Il s’active dans la dernière ligne droite si Mejiro Ardan (Ballroom) se trouve entre le top ≥20% et le top ≤40% (≥2 n ≤4 en CM / ≥2 n ≤5 en LoH) et qu’il y a une uma derrière elle à moins de 1L.<br>
-L’unique est puissant.
-
-⏩ **Sakura Chiyono O (Ballroom)** :
-
-_Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi courir parfaitement en Mile. Avec de l’inspiration, elle peut courir en tant que Front Runner (1:star:). Elle possède un gold de vélocité universelle et un gold hybride de vélocité et de recovery pour le Medium. Son unique est un boost d’accélération s’activant exactement à 650m de course restant._
- 
-- Elle possède 3 bonus de croissance : 8% en :speed:, 14% en :power: et 8% en :wit:. C’est un excellent combo, surtout avec les decks Guts.
- 
-- Ses gold skills et skills évolués sont :
- 
-    - **Beeline Burst**, la gold version de _Straightaway Adept_. C’est un gold vélocité de ligne droite qui peut parfois s'activer 2 fois sur les courses Long. C’est un bon skill en Medium et très bon en Long.
-
-    - ↪️ _**Bloom Down the Branch**_ est l’évolution de Sakura Chiyono O (Ballroom) pour **Beeline Burst**. L’évolution améliore la puissance du skill
-
-    ::: details Obtention
-
-    - Posséder au moins 3 skills de vélocité
-    - Avoir au moins 800 Speed
-
-    :::
- 
-    - **Burning Soul**, la gold version de _Fighting Spirit_. C’est un gold de vélocité et de reovery pour le Medium, s’activant en Mid-Race entre le top 30% et le top 80% (≥3 n ≥7 en CM / ≥4 n ≤10 en LoH) si elle contesté sur un côté.<br>
-    C’est un bon skill pour les Pace Chaser et les Late Surger, bien que moins fiables que les top skills de recovery si vous le prenez pour le heal.
- 
-    - ↪️ _**I Don’t Wanna Lose !**_ est l’une des évolutions de Sakura Chiyono O (Ballroom) pour **Burning Soul**. L’évolution améliore la puissance de la recovery, équivalent à un gold skill de recovery.
- 
-    ::: details Obtention
- 
-    - Il y a 2 conditions possibles : Gagner deux courses G1 en tant que Pace Chaser. Ou alors, avoir au moins 800 Power
-    - Posséder au moins 4 skills pour le Medium
- 
-    :::
- 
-    - ↪️_**Now’s the Time to Bloom !**_ est l’autre évolution de Sakura Chiyono O (Ballroom) pour **Burning Soul**. Le skill devient restreint en distance Mile, et devient un boost de Current Speed, mais le reste des condition d'activation ne changent pas. Cela lui permet d’être plus fiable en Mile.
- 
-    ::: details Obtention
- 
-    - Avoir au moins 800 Wit
-    - Posséder au moins 2 skills pour le Mile
- 
-    :::
- 
-    ::: warning 3ème skill évolué
- 
-    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Now’s the Time to Bloom !_** est le 3ème skill évolué de Sakura Chiyono O, vous ne pourez l'obtenir que plus tard.
- 
-    :::
- 
-- Sakura Chiyono O possède 1 Secret Event :
- 
-    Si elle gagne sa course obligatoire Asahi Hai Futury Stakes et les deux courses optionnels Tokyo Sports Hai Junior Stakes et Radio Nikkei Sho, elle recevra 15 en Stamina et Speed, 30 Skill Points et des hints pour Shifting Gears et Acceleration.<br>
-    Ce n’est pas intéressant à chercher.
- 
-- Son unique, _**Watch ! Me ! BLOOM !**_, est un boost d’accélération de durée un peu amélioré. Afin de s’activer, elle aura besoin d’être contesté sur le côté en Mid-Race. L'unique s’active exactement à 650m de course restant, si Sakura Chiyono O (Ballroom) est entre le top 30% et le top 40% (≥3 n ≤4 en CM / ≥4 n ≤5 en LoH).<br>
-L’unique s’active tardivement en Medium et trop tôt en Mile. L’unique est plus intéressant pour les courses compris entre 1800m et 2000m, où il trouvera un peu de valeur.
-
-#### Pull ou pas ? :
-
-Non, seulement si elles sont vos Oshi.
- 
-Mejiro Ardan (Ballroom) est meilleure que son alt, bien qu’elle soit plus compliquée avec sa plus forte consommation en HP. Elle est la meilleure des 2 alts de cette bannière.
- 
-Sakura Chiyono O (Ballroom) possède un moins bon unique mais des meilleures skills évolués. Elle est meilleure que son alt, mais reste une uma assez faible.
- 
-Elles ne sont pas à pull.
-
-### Bannière Support à suivre : Nice Nature Power SSR & Mejiro McQueen Stamina SSR
-
-⏩ **Nice Nature Power SSR** :
-
-_Nice Nature Power SSR est une carte Généraliste._
- 
-- La carte possède une croissance équilibrée. A 1LB, elle débloque Stamina Bonus puis Mood Effect à 3LB.
- 
-- Son Unique Effect lui donne 3 Power Bonus quand sa jauge est pleine.
- 
-- Elle possède un Friendship Bonus, Special Priority et Mood Effect correct. Elle possède aussi Skill Point Bonus, Stamina Bonus et 3 Power Bonus. Cela fait que ses rainbows sont plutôt bons et un cross-training moyen.<br>
-En statstick, elle est d’une puissance similaire à El Condor Pasa Power SSR en cross-training , et meilleure qu’elle en rainbows. La seule carte Power qui est meilleure en statstick est Narita Brian Powwer SSR. Mais la force principale de Nice Nature Power SSR est sa liste de skills
- 
-- Elle possède une liste de 8 hints❗, principalement généraliste et surtout très puissants (_Uma Stan_ / _Slipstream_ / _Straightaway Adept_ / _Corner Adpet_). Elle possède aussi des très bons Hints Levels et Hint Frequency. Ses hints seront puissants et utiles.
- 
-- Son gold skill est **Perfect Spot !**, la gold version de _Slipstream_. C’est un gold skill de vélocité qui peut s’activer après 10s de course et si une uma a été devant elle pendant 3s. Le skill peut se réactiver s’il s’active suffisamment tôt et si la course est suffisamment longue.<br>
-C’est un excellent skill pour toutes les stratégies sauf les Runaways (tant qu’elles ne peuvent pas survivre contre d’autres Runaways).
- 
-- Ses 2 autres Chain Events (si vous prenez le second choix au premier) nous permettent de recevoir _Tail Held High_ et _Nimble Navigator_, encore des hints excellents. Elle possède aussi un évènement qui donne _Ramp Up_, comme toutes les cartes Nice Nature.
-
-⏩ **Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze]** :
-
-_Mejiro McQueen Stamina SSR est une carte Spécialiste pour le Long. C'est la version gacha._
- 
-- La carte est backloaded. Elle débloque à 1LB Skill Point Bonus puis Guts Bonus à 3LB et un second à MLB. La carte est backloaded vu que son Friendship Bonus et Special Priority augmente fortement entre 0LB et MLB.
- 
-- Son Unique Effect lui donne 3 Stamina Bonus quand sa jauge est pleine.
- 
-- Elle possède un bon Friendship Bonus et Special Priority, et une bonne quantité de Stat Bonus (Skill Point Bonus, 3 Stamina Bonus et 2 Guts Bonus).<br>
-Ses rainbows sont meilleures que Super Creek Stamina SSR, mais son cross-training est inexistant en dehors de ses stats bonus.
- 
-- Elle propose une liste de 9 hints, avec les intéressants _Feature Act_, _Long Straightaways_ et _Corners_. Elle possède Hint Level et Hint Frequency, mais ils sont très faibles. Ses hints sont médiocres.
- 
-- Son gold skill est **Light-Footed as a Hare**, la gold version de _Undistracted_. C’est un gold skill de recovery pour le Long, qui possède aussi un boost de vélocité. Le skill s’active aléatoirement en Mid-Race.
- 
-- Son second Chain Event donne _My True Strength_, le skill d’accélération pour les Pace Chaser en Long si vous avis pris le premier choix au premier Chain Event.
+[Vous pouvez retrouver les informations de la carte ici](/guides/Gacha-was-a-mistake/archives/Support-gacha-reviews-2026.md#_65-air-groove-wit-ssr-narita-brian-power-ssr)
 
 #### PULL OU PAS
 
-Non, elles sont cependant d’excellent borrow.
+Non, sauf si c'est pour compléter Eishin Flash Speed SSR, si vous êtes spécialistes Late Surger.
+
+Air Groove est dépassé par les autres cartes Wit, et seul Eishin Flash Speed SSR garde une utilité. Au prochain scénario, elle deviendra la seconde carte Speed pour les Late Surger.
+
+---
+
+# Bannières à suivre (11 Janvier 23h)  
+
+![Image de présentation de la bannière à suivre](/public/assets/Gacha-reviews/2027/078_Banners_early_preview.jpg)
+
+### Bannière Umamusume à suivre : Neo Universe ★★★
+
+⏩ **Neo Universe** :
+
+_Neo Universe est une Late Surger pour le Medium. Elle court aussi parfaitement en tant que Pace Chaser. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant qu’End Closer (respectivement 1 :star:, 1 :star: et 4 :star:). Elle possède un gold de vélocité pour le Medium et un gold de Current Speed pour le Medium. Son unique est un boost de vélocité de Mid-Race._
  
-Nice Nature Power SSR est bonne en tant que Flex Power pour toutes les courses et stratégies sauf en Sprint et Mile, où la backline préfère Daiichi Ruby Power SSR.
-Et elle est aussi excellente pour le mode Auto. Elle + Progenitors and Guides + Light Hello donne une liste de hints généralistes quasiment parfaites et sont la base des decks parents.
+- Elle possède un unique bonus de croissance : 30% en :wit:. C’est très spécifique et cela lui permet d’être jouée avec une seule carte Wit. En plus, être une Late Surger Medium veut dire que sa meilleure carte Wit est Mejiro Ramonu, donc sa stat de Wit ne sera pas un problème à monter.<br>
+Cela lui permet de prendre 2 cartes Guts / Power, ou de faire un mixte entre une carte Stamina / Power / Guts.
  
-Mejiro McQueen Stamina SSR est moins importante que Nice Nature Power SSR. Elle est la meilleure carte Stamina pour le Long, peu importe la stratégie. Ce n’est pas une carte à pull, seulement à borrow, car en dehors de son gold skill, elle possède une faible utilité.
+- Ses gold skills et skills évolués sont :
  
-Nice Nature Power SSR peut-être une carte intéressante à avoir, mais on sort d’une grosse bannière support et on approche d’une grosse bannière pour les Front Runner. C’est une carte sympa en spook ou à prendre avec un ticket SSR, vu qu’elle aura de l’utilité pour les parents dès LB0.
+    - **Come What May**, la gold version de _All I’ve Got_. C’est un gold de vélocité pour le Medium, s’activant sur une ligne droite si elle est entre le top 20% et le top 60% (≥2 n ≤5 en CM / ≥2 n ≤7 en LoH) et qu’elle entre en Last Spurt Mode.
+ 
+    - ↪️_**Beyond the Stars with You**_ est l’évolution de **Come What May** de Neo Universe. L’évolution améliore la puissance du skill.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles. Gagner le Satsuki Sho et le Tokyo Yushun. Ou alors, posséder au moins 2 skills pour le Medium.
+    - Avoir au moins 800 Wit.
+ 
+    :::
+ 
+    - **Luminescence**, la gold version d’_Ignition_. C’est un gold de Current Speed pour le Medium, qui s’active après que l’utilisatrice est activée 13 skills. C’est une activation similaire à Tail Held High, il faut juste beaucoup plus de skills.<br>
+    C’est un très bon skill et aussi un nouveau skill.
+ 
+    - ↪️_**Cross the Sea of Stars**_ est l’évolution de **Luminscence** de Neo Universe. L’évolution améliore la durée du skill (2,4s -> 4s). C’est une meilleure évolution que de simplement augmenter la puissance.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles. Obtenir l’évènement « A Star-Sky Connect ». Ou alors, posséder au moins 2 green skills.
+    - Posséder au moins 3 skills de vélocité.
+ 
+    :::
+ 
+- Neo Universe possède un Secret Event :
+ 
+    Elle le débloque si elle gagne le Spring Triple Crown (Osaka Hai, Tenno Sho (Spring) et Takarazuka Kinen (Senior)). Cela veut dire de faire une course optionnelle dans sa carrière, le Takarazuka Kinen. En récompense, elle obtient 20 en Stamina et Power, et des hints pour _Slick Surge_ et _Pedal to the Metal_.<br>
+    C’est un Secret Event rentable à faire.
+ 
+- Son unique, **_Ad Astra_**, est un boost de vélocité, qui possède une variation plus puissante. L’unique s’active entre 50% et 55% de distance de la course, si Neo Universe se trouve entre le top 40% et le top 80% (≥4 n ≤7 en CM / ≥5 n ≤10 en LoH). La version améliorée s’active dans les courses Medium, si elle à activé au moins 7 skills.<br>
+C’est un très bon unique, simple d’avoir la version améliorée tout en étant en Mid-Race ce qui en fait un outil de positionnement en plus. Neo Universe est un bon parent en Medium pour les Pace Chaser et les Late Surger.
+
+#### Pull ou pas ? :
+
+Si elle est votre Oshi, que vous voulez jouer META ou que vous êtes un spécialiste de Late Surger, oui.
+ 
+Neo Universe est une excellente uma pour le Medium, la meilleure Late Surger pour cette distance. Son unique et Beyond the Stars with You lui donne un gros boost de vélocité en Mid-Race et Last Straight, 2 moments clés des courses.<br>
+De plus, Cross the Seas of Stars sera utilisé en Mid-Race ou en Late-Race, en fonction des skills que vous prenez, ce qui accentue sa puissance et le fait d’être complète sur basiquement toute la seconde moitié de course.
+ 
+C’est une uma à pull pour les spécialistes Late Surger.
+
+### Bannière Support à suivre : Symboli Rudolf Guts SSR & Gold Ship Stamina SR
+
+⏩ **Symboli Rudolf SSR** :
+
+_Symboli Rudolf Guts SSR est une carte Spécialiste pour le Medium._
+ 
+- La carte est backloaded. A 1LB, elle débloque Power Bonus puis Guts Bonus à 3LB et un second Guts Bonus à MLB.
+ 
+- Son Unique Effect lui donne 2 Speed Bonus quand sa jauge atteint 80 (orange)
+ 
+- Elle possède un bon Special Priority et un Training Effectiveness correct. Son Friendship Bonus est cependant faible. C’est compensé par ses Stats Bonus qui améliore la puissance de ses rainbows.<br>
+En tant que statstick, elle reste en dessous de Haru Urara Guts, mais se trouve à un même niveau que Twin Turbo Guts, en ayant de moins bon rainbows mais un meilleure cross-training. Si on la compare avec une autre carte Guts Spécialiste en Medium, Yaeno Muteki, elle donne moins de SP mais plus dans les autres stats.
+ 
+- Elle possède une liste de 12❗ hints, principalement pour le Medium, dont _Break the Mold_, un skill de Current Speed. Elle possède un très bon Hint Level et Hint Frequency, ses hints seront puissants.
+ 
+- Son gold skill est Swinging Maestro, la gold version de Corner Recovery. C’est un recovery qui s’active au premier corner possible, qui sont dans le Mid-Race. C’est un excellent skill.<br>
+Cela permet de prendre une carte Guts à la place d’une carte Stamina dans les longs Medium. Elle peut être utilisée en remplacement à Super Creek Stamina SSR (tant que les mécaniques liées à la Stamina ne sont pas dans le jeu).
+
+⏩ **Gold Ship Stamina SR** :
+
+- La carte est backloaded. A 1LB, elle débloque le combo de Hint Level et Hint Frequency puis Guts Bonus à MLB.
+ 
+- Son Unique Effect lui donne 5 de Training Effectiveness et 5 de Race Bonus.
+ 
+- Elle possède un Friendship Bonus moyen et un Special Priority faible. Elle possède un bon Race Bonus avec son Unique Effect (15%)<br>
+En tant que statstick, elle est inférieure aux puissantes cartes Stamina SR.
+ 
+- Elle possède une liste de 24❗ hints, dont la majorité sont peu intéressants. Les autres hints sont excellents, surtout pour les End Closer. Elle possède Hint Level et Hint Frequency, ce qui rend ses hints sympa.
+ 
+- Son premier Chain Event nous permet d’obtenir _Risky Business_, en prenant le premier choix.
+
+#### PULL OU PAS
+
+Non.
+ 
+Symboli Rudolf Guts SSR peut être un borrow sympa en Medium, mais elle n’est clairement pas à pull et peut être compensée par d’autre carte Guts.
+ 
+Gold Ship Stamina SR est une assez mauvaise carte.
+ 
+Ne pullez pas sur cette bannière.
 
 ### Vous pouvez consulter les archives des précédentes bannières
 

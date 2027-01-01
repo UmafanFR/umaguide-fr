@@ -2303,3 +2303,127 @@ Symboli Kris S est une uma basique, qui devient bonne grâce à Claw Forward qui
 Le choix de la pull ou pas va aussi dépendre de la composition de team que vous préférez en PvP. Si vous jouez 3 aces, c’est un bon choix. Mais si vous jouez un seul Ace avec 2 debuffeurs ou 2 Ace avec un debuffeur, il serait mieux de la skip. Comme dit plus haut, elle est pour l’instant la deuxième meilleur Late Surger pour le Long, mais pendant Grand Master, une autre uma (Sakura Laurel) sortira pour prendre la première place à Satono Diamond (New Year), ce qui sortira Symboli Kris S de vos équipes.
 
 ::::
+
+## #76 - Mejiro Ardan (Ballroom) & Sakura Chiyono O (Ballroom) ★★★
+
+![Image de présentation de la bannière Symboli Kris S](/public/assets/Gacha-reviews/2026/076_Uma-Banner.png)
+
+:::: details REVIEW
+
+⏩ **Mejiro Ardan (Ballroom)** :
+
+_Mejiro Ardan (Ballroom) est une Pace Chaser pour le Medium. Avec de l’inspiration, elle peut courir en Mile et Long, mais aussi en tant que Front Runner et Late Surger (respectivement 1 :star:, 7 :star:, 4 :star: et 7 :star:). Elle possède un gold de recovery universelle et un gold de vélocité pour le Medium. Son unique est un boost de vélocité de Late-Race._
+ 
+- Elle possède 3 bonus de croissance : 8% en :speed:, 8% en :stamina: et 14% en :wit:. C’est un bon combo. Ses decks sont assez flexibles, avec la possibilité d'utiliser qu’une seul carte Wit grâce à son bonus de croissance en Wit élevé. Elle utilisera une carte Power en Flex, vu que son skill de recovery servira pour les Stamina Drain de ses skills.
+ 
+- Ses gold skills et skills évoluées sont :
+ 
+    - **Indomitable**, la gold version de _Pace Strategy_. C’est un gold de recovery universel, qui s’active en Mid-Race si l’utilisatrice se faitt doubler par une uma.
+ 
+    - ↪️ _**Elegant Phosphorescence**_ est l’une des évolutions de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie l’activation et donne un boost de vélocité au skill. Le skill s’active aléatoirement en seconde moitié de Mid-Race si elle est une Pace Chaser.<br>
+    Le problème de cette évolution sont les conditions d’obtention qui sont mauvaises.
+ 
+    ::: details Obtention
+ 
+    - Posséder au moins 2 skills de Recovery
+    - Avoir au moins 600 Stamina
+ 
+    :::
+ 
+    - ↪️ _**Mystic Flame**_ est l’autre évolution de Mejiro Ardan (Ballroom) pour son gold skill **Indomitable**. L’évolution modifie aussi son activation et donne un boost plus puissant de vélocité, pour une recovery plus faible. Le skill s’active aléatoirement en première moitié de Mid-Race si elle est une Pace Chaser. C’est la meilleure évolution des 2.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : ne rater aucun entraînement pendant toute sa carrière. Ou alors, avoir au moins 800 Wit
+    - Posséder au moins 3 skills de vélocité
+ 
+    :::
+ 
+    ::: warning 3ème skill évolué
+ 
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Mystic Flame_** est le 3ème skill évolué de Mejiro Ardan (Ballroom), vous ne pourez l'obtenir que plus tard.
+ 
+    :::
+ 
+    - **Flash Forward**, la gold version de _Medium Straightaway_. C’est un gold de vélocité pour le Medium qui s’active dans une ligne droite random.<br>
+    C’est un bon skill. Son coût peut cependant être élevé si vous n’avez pas de hints sur Medium Straightaway.
+ 
+    - ↪️ _**Fleeting Afterglow**_ est l’évolution de Mejiro Ardan (Ballroom) pour son gold skill **Flash Forward**. L’évolution modifie ses conditions d’activation, et devient restreint aux Pace Chaser. Le skill s’active alors dans le final straight. <br>
+    Le skill reçoit un gros boost de puissance pour une perte d'HP équivalent à 2 white skill.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : Gagner Tokyo Yushun et Tenno Sho (Autumn). Ou alors, posséder au moins 4 skills pour le Medium
+    - Posséder au moins 2 skills de Pace Chaser
+    - Avoir au moins 800 Speed
+
+    :::
+ 
+- Son unique, _**Danser le Présent**_, est un boost de vélocité et de Current Speed, pour une forte consommation en HP, équivalent à 2 white skills. Il s’active dans la dernière ligne droite si Mejiro Ardan (Ballroom) se trouve entre le top ≥20% et le top ≤40% (≥2 n ≤4 en CM / ≥2 n ≤5 en LoH) et qu’il y a une uma derrière elle à moins de 1L.<br>
+L’unique est puissant.
+
+⏩ **Sakura Chiyono O (Ballroom)** :
+
+_Sakura Chiyono O (Ballroom) est une Pace Chaser pour le Medium. Elle peut aussi courir parfaitement en Mile. Avec de l’inspiration, elle peut courir en tant que Front Runner (1:star:). Elle possède un gold de vélocité universelle et un gold hybride de vélocité et de recovery pour le Medium. Son unique est un boost d’accélération s’activant exactement à 650m de course restant._
+ 
+- Elle possède 3 bonus de croissance : 8% en :speed:, 14% en :power: et 8% en :wit:. C’est un excellent combo, surtout avec les decks Guts.
+ 
+- Ses gold skills et skills évolués sont :
+ 
+    - **Beeline Burst**, la gold version de _Straightaway Adept_. C’est un gold vélocité de ligne droite qui peut parfois s'activer 2 fois sur les courses Long. C’est un bon skill en Medium et très bon en Long.
+
+    - ↪️ _**Bloom Down the Branch**_ est l’évolution de Sakura Chiyono O (Ballroom) pour **Beeline Burst**. L’évolution améliore la puissance du skill
+
+    ::: details Obtention
+
+    - Posséder au moins 3 skills de vélocité
+    - Avoir au moins 800 Speed
+
+    :::
+ 
+    - **Burning Soul**, la gold version de _Fighting Spirit_. C’est un gold de vélocité et de reovery pour le Medium, s’activant en Mid-Race entre le top 30% et le top 80% (≥3 n ≥7 en CM / ≥4 n ≤10 en LoH) si elle contesté sur un côté.<br>
+    C’est un bon skill pour les Pace Chaser et les Late Surger, bien que moins fiables que les top skills de recovery si vous le prenez pour le heal.
+ 
+    - ↪️ _**I Don’t Wanna Lose !**_ est l’une des évolutions de Sakura Chiyono O (Ballroom) pour **Burning Soul**. L’évolution améliore la puissance de la recovery, équivalent à un gold skill de recovery.
+ 
+    ::: details Obtention
+ 
+    - Il y a 2 conditions possibles : Gagner deux courses G1 en tant que Pace Chaser. Ou alors, avoir au moins 800 Power
+    - Posséder au moins 4 skills pour le Medium
+ 
+    :::
+ 
+    - ↪️_**Now’s the Time to Bloom !**_ est l’autre évolution de Sakura Chiyono O (Ballroom) pour **Burning Soul**. Le skill devient restreint en distance Mile, et devient un boost de Current Speed, mais le reste des condition d'activation ne changent pas. Cela lui permet d’être plus fiable en Mile.
+ 
+    ::: details Obtention
+ 
+    - Avoir au moins 800 Wit
+    - Posséder au moins 2 skills pour le Mile
+ 
+    :::
+ 
+    ::: warning 3ème skill évolué
+ 
+    Les umas qui possèdent un 3ème skill évolué, ne l'auront pas forcément dès leur sortie. **_Now’s the Time to Bloom !_** est le 3ème skill évolué de Sakura Chiyono O, vous ne pourez l'obtenir que plus tard.
+ 
+    :::
+ 
+- Sakura Chiyono O possède 1 Secret Event :
+ 
+    Si elle gagne sa course obligatoire Asahi Hai Futury Stakes et les deux courses optionnels Tokyo Sports Hai Junior Stakes et Radio Nikkei Sho, elle recevra 15 en Stamina et Speed, 30 Skill Points et des hints pour Shifting Gears et Acceleration.<br>
+    Ce n’est pas intéressant à chercher.
+ 
+- Son unique, _**Watch ! Me ! BLOOM !**_, est un boost d’accélération de durée un peu amélioré. Afin de s’activer, elle aura besoin d’être contesté sur le côté en Mid-Race. L'unique s’active exactement à 650m de course restant, si Sakura Chiyono O (Ballroom) est entre le top 30% et le top 40% (≥3 n ≤4 en CM / ≥4 n ≤5 en LoH).<br>
+L’unique s’active tardivement en Medium et trop tôt en Mile. L’unique est plus intéressant pour les courses compris entre 1800m et 2000m, où il trouvera un peu de valeur.
+
+#### Pull ou pas ? :
+
+Non, seulement si elles sont vos Oshi.
+ 
+Mejiro Ardan (Ballroom) est meilleure que son alt, bien qu’elle soit plus compliquée avec sa plus forte consommation en HP. Elle est la meilleure des 2 alts de cette bannière.
+ 
+Sakura Chiyono O (Ballroom) possède un moins bon unique mais des meilleures skills évolués. Elle est meilleure que son alt, mais reste une uma assez faible.
+ 
+Elles ne sont pas à pull.
+
+::::
