@@ -2075,3 +2075,57 @@ Oguri Cap reste une carte intéressante en borrow pour les Pace Chaser en Medium
 Ne pullez pas sur cette bannière.
 
 :::
+
+## #76 - Nice Nature Power SSR & Mejiro Mc Queen Stamina SSR
+
+![Image de présentation de la bannière Pas de nouvelle bannière support](/public/assets/Gacha-reviews/2026/076_Card-Banner.png)
+
+::: details REVIEW
+
+⏩ **Nice Nature Power SSR** :
+
+_Nice Nature Power SSR est une carte Généraliste._
+ 
+- La carte possède une croissance équilibrée. A 1LB, elle débloque Stamina Bonus puis Mood Effect à 3LB.
+ 
+- Son Unique Effect lui donne 3 Power Bonus quand sa jauge est pleine.
+ 
+- Elle possède un Friendship Bonus, Special Priority et Mood Effect correct. Elle possède aussi Skill Point Bonus, Stamina Bonus et 3 Power Bonus. Cela fait que ses rainbows sont plutôt bons et un cross-training moyen.<br>
+En statstick, elle est d’une puissance similaire à El Condor Pasa Power SSR en cross-training , et meilleure qu’elle en rainbows. La seule carte Power qui est meilleure en statstick est Narita Brian Powwer SSR. Mais la force principale de Nice Nature Power SSR est sa liste de skills
+ 
+- Elle possède une liste de 8 hints❗, principalement généraliste et surtout très puissants (_Uma Stan_ / _Slipstream_ / _Straightaway Adept_ / _Corner Adpet_). Elle possède aussi des très bons Hints Levels et Hint Frequency. Ses hints seront puissants et utiles.
+ 
+- Son gold skill est **Perfect Spot !**, la gold version de _Slipstream_. C’est un gold skill de vélocité qui peut s’activer après 10s de course et si une uma a été devant elle pendant 3s. Le skill peut se réactiver s’il s’active suffisamment tôt et si la course est suffisamment longue.<br>
+C’est un excellent skill pour toutes les stratégies sauf les Runaways (tant qu’elles ne peuvent pas survivre contre d’autres Runaways).
+ 
+- Ses 2 autres Chain Events (si vous prenez le second choix au premier) nous permettent de recevoir _Tail Held High_ et _Nimble Navigator_, encore des hints excellents. Elle possède aussi un évènement qui donne _Ramp Up_, comme toutes les cartes Nice Nature.
+
+⏩ **Mejiro McQueen Stamina SSR [Heart Aflutter in the Evening Breeze]** :
+
+_Mejiro McQueen Stamina SSR est une carte Spécialiste pour le Long. C'est la version gacha._
+ 
+- La carte est backloaded. Elle débloque à 1LB Skill Point Bonus puis Guts Bonus à 3LB et un second à MLB. La carte est backloaded vu que son Friendship Bonus et Special Priority augmente fortement entre 0LB et MLB.
+ 
+- Son Unique Effect lui donne 3 Stamina Bonus quand sa jauge est pleine.
+ 
+- Elle possède un bon Friendship Bonus et Special Priority, et une bonne quantité de Stat Bonus (Skill Point Bonus, 3 Stamina Bonus et 2 Guts Bonus).<br>
+Ses rainbows sont meilleures que Super Creek Stamina SSR, mais son cross-training est inexistant en dehors de ses stats bonus.
+ 
+- Elle propose une liste de 9 hints, avec les intéressants _Feature Act_, _Long Straightaways_ et _Corners_. Elle possède Hint Level et Hint Frequency, mais ils sont très faibles. Ses hints sont médiocres.
+ 
+- Son gold skill est **Light-Footed as a Hare**, la gold version de _Undistracted_. C’est un gold skill de recovery pour le Long, qui possède aussi un boost de vélocité. Le skill s’active aléatoirement en Mid-Race.
+ 
+- Son second Chain Event donne _My True Strength_, le skill d’accélération pour les Pace Chaser en Long si vous avis pris le premier choix au premier Chain Event.
+
+#### PULL OU PAS
+
+Non, elles sont cependant d’excellent borrow.
+ 
+Nice Nature Power SSR est bonne en tant que Flex Power pour toutes les courses et stratégies sauf en Sprint et Mile, où la backline préfère Daiichi Ruby Power SSR.
+Et elle est aussi excellente pour le mode Auto. Elle + Progenitors and Guides + Light Hello donne une liste de hints généralistes quasiment parfaites et sont la base des decks parents.
+ 
+Mejiro McQueen Stamina SSR est moins importante que Nice Nature Power SSR. Elle est la meilleure carte Stamina pour le Long, peu importe la stratégie. Ce n’est pas une carte à pull, seulement à borrow, car en dehors de son gold skill, elle possède une faible utilité.
+ 
+Nice Nature Power SSR peut-être une carte intéressante à avoir, mais on sort d’une grosse bannière support et on approche d’une grosse bannière pour les Front Runner. C’est une carte sympa en spook ou à prendre avec un ticket SSR, vu qu’elle aura de l’utilité pour les parents dès LB0.
+
+:::
